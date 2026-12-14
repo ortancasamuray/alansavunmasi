@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Alan Savunması: dokunmatik tahtalar için iki kişilik alan ve çevre kale oyunu"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/ortancasamuray/alansavunmasi"
 
 [[bin]]
 name = "alansavunmasi"
