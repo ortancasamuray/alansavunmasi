@@ -145,6 +145,8 @@ pub struct Game {
     pub time: f32,
     pub menu_armed: f32,
     pub quit: bool,
+    /// Menüde Hakkında kartı açık.
+    pub about: bool,
     pub cues: Vec<Cue>,
     pub sound_on: bool,
     rng: fastrand::Rng,
@@ -168,6 +170,7 @@ impl Game {
             time: 0.0,
             menu_armed: 0.0,
             quit: false,
+            about: false,
             cues: Vec::new(),
             sound_on: true,
             rng,
@@ -183,8 +186,8 @@ impl Game {
         self.cues.push(Cue::Say(text));
     }
 
-    pub fn menu_signature(&self) -> (bool, bool) {
-        (self.sound_on, self.live)
+    pub fn menu_signature(&self) -> (bool, bool, bool) {
+        (self.sound_on, self.live, self.about)
     }
 
     /// Görev girişi; süre dolduysa örnek çözüm de gösterildiği için uzun.
@@ -233,6 +236,10 @@ impl Game {
     }
 
     pub fn escape(&mut self) -> bool {
+        if self.about {
+            self.about = false;
+            return false;
+        }
         if self.state == State::Menu {
             self.quit = true;
             true
@@ -331,6 +338,18 @@ impl Game {
         let b = Buttons::get();
         match self.state {
             State::Menu => {
+                if self.about {
+                    if crate::hakkinda::kapat(crate::render::W, crate::render::H, 1.0).contains(pos) {
+                        self.about = false;
+                        self.sfx(Sfx::Tap);
+                    }
+                    return;
+                }
+                if b.about.contains(pos) {
+                    self.about = true;
+                    self.sfx(Sfx::Tap);
+                    return;
+                }
                 if b.quit.contains(pos) {
                     self.quit = true;
                 } else if b.mute.contains(pos) {
