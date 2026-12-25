@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ro\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fontul aldin nu a fost găsit (pachetul fonts-dejavu-core trebuie instalat)"
+
+msgid "1. OYUNCU"
+msgstr "JUCĂTORUL 1"
+
+msgid "2. OYUNCU"
+msgstr "JUCĂTORUL 2"
+
+msgid "Yeni görev!"
+msgstr "Misiune nouă!"
+
+msgid "Önce şekil çiz!"
+msgstr "Desenează întâi o figură!"
+
+msgid "Yanlış şekil!"
+msgstr "Figură greșită!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "LOVITURĂ CRITICĂ!"
+
+msgid "Kritik vuruş!"
+msgstr "Lovitură critică!"
+
+msgid "Süre bitti!"
+msgstr "S-a terminat timpul!"
+
+msgid "Kale yıkıldı!"
+msgstr "Castelul a căzut!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "A câștigat primul jucător!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "A câștigat al doilea jucător!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Trebuie să exersezi!"
+
+msgid "TEBRİKLER!"
+msgstr "FELICITĂRI!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Trebuie să exersezi mai mult!"
+
+msgid "Alan Savunması"
+msgstr "Apărarea ariei"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versiunea {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Joc cu arii, perimetre și castele pentru doi pe tablă tactilă"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Software liber: GNU GPL 3.0 sau ulterioară"
+
+msgid "Sistem dili"
+msgstr "Limba sistemului"
+
+msgid "KAPAT"
+msgstr "ÎNCHIDE"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "MISIUNEA {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "CRITIC +10"
+
+msgid "Alan: {} br²"
+msgstr "Arie: {} u²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Arie: {} u²   Perimetru: {} u"
+
+msgid "   ({} parça!)"
+msgstr "   ({} bucăți!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Contor oprit: calculează singur aria"
+
+msgid "KİLİTLİ {} sn"
+msgstr "BLOCAT {} s"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "TIMP EXPIRAT! Exemplu de rezolvare:"
+
+msgid "GÖREV {}"
+msgstr "MISIUNEA {}"
+
+msgid "Görev kartını oku!"
+msgstr "Citește cardul misiunii!"
+
+msgid "TEMİZLE"
+msgstr "GOLEȘTE"
+
+msgid "ARAÇ (değiştir)"
+msgstr "UNEALTĂ (schimbă)"
+
+msgid "ARAÇ"
+msgstr "UNEALTĂ"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "CONSTRUIEȘTE / FOC!"
+
+msgid "KRİTİK −{}"
+msgstr "CRITIC −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "SIGUR?"
+
+msgid "MENÜ"
+msgstr "MENIU"
+
+msgid "{} KAZANDI!"
+msgstr "{} A CÂȘTIGAT!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Mod: {} ({})  ·  {} misiuni"
+
+msgid "Kale canı: {} / 100"
+msgstr "Viața castelului: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Figuri corecte: {}  (critice {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Figuri greșite: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Nu ai trimis nicio figură!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Nicio greșeală!"
+
+msgid "Tekrar çalış:"
+msgstr "Mai exersează:"
+
+msgid "TEKRAR OYNA"
+msgstr "JOACĂ DIN NOU"
+
+msgid "ANA MENÜ"
+msgstr "MENIU PRINCIPAL"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "CONTOR: DA"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "CONTOR: NU"
+
+msgid "SES: AÇIK"
+msgstr "SUNET: DA"
+
+msgid "SES: KAPALI"
+msgstr "SUNET: NU"
+
+msgid "HAKKINDA"
+msgstr "DESPRE"
+
+msgid "ÇIKIŞ"
+msgstr "IEȘIRE"
+
+msgid "ALAN SAVUNMASI"
+msgstr "APĂRAREA ARIEI"
+
+msgid "Kale İnşası"
+msgstr "Construirea castelului"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Desenează figura cerută și lovește castelul rival cu CONSTRUIEȘTE / FOC!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Arie = a × b      Perimetru = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Stânga: jucătorul 1 (albastru), dreapta: jucătorul 2 (portocaliu). Trage cu degetul: trasează un dreptunghi sau colorează pătrățele."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Figură corectă: 25 daune; perimetru minim/arie maximă sau sub 3 s: +10 CRITIC. O figură greșită blochează 1,5 s."
+
+msgid "Aferin!"
+msgstr "Bine lucrat!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Minunat!"
+
+msgid "Süpersin!"
+msgstr "Ești super!"
+
+msgid "Çok güzel!"
+msgstr "Foarte frumos!"
+
+msgid "Tebrikler!"
+msgstr "Felicitări!"
+
+msgid "AFERİN!"
+msgstr "BINE LUCRAT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "MINUNAT!"
+
+msgid "SÜPERSİN!"
+msgstr "EȘTI SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "FOARTE FRUMOS!"
+
+msgid "KOLAY"
+msgstr "UȘOR"
+
+msgid "ORTA"
+msgstr "MEDIU"
+
+msgid "USTA"
+msgstr "EXPERT"
+
+msgid "Temel alan"
+msgstr "Arie de bază"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Arie și perimetru"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Figură compusă, triunghi"
+
+msgid "Alanı verilen kare"
+msgstr "Pătrate și dreptunghiuri"
+
+msgid "ve dikdörtgenler"
+msgstr "cu aria dată"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Aceeași arie, alt perimetru;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "perimetru minim, arie maximă"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Figuri dintr-o bucată ca L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "și triunghi dreptunghic"
+
+msgid "DİKDÖRTGEN"
+msgstr "DREPTUNGHI"
+
+msgid "SERBEST"
+msgstr "LIBER"
+
+msgid "DİK ÜÇGEN"
+msgstr "TRIUNGHI DREPTUNGHIC"
+
+msgid "{} br²"
+msgstr "{} u²"
+
+msgid "Alanı {}"
+msgstr "Arie {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "desenează un dreptunghi"
+
+msgid "olan bir kare çiz"
+msgstr "desenează un pătrat"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Arie {}, perimetru {} u:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "desenează dreptunghiul"
+
+msgid "Alanı {} olan,"
+msgstr "Arie {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "dreptunghi cu perimetru MINIM"
+
+msgid "Çevresi {} br olan,"
+msgstr "Perimetru {} u:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "dreptunghi cu arie MAXIMĂ"
+
+msgid "olan tek parça şekil"
+msgstr "figură dintr-o bucată"
+
+msgid "Alanı {} olan"
+msgstr "Arie {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "desenează un triunghi dreptunghic"
+
+msgid "örnek şekil"
+msgstr "figură exemplu"
+
+msgid "Alan {}, istenen {}"
+msgstr "Arie {}, cerută {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Desenează un triunghi dreptunghic din colț în colț"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Desenează figura cu pătrate unitate"
+
+msgid "{},5 br²"
+msgstr "{},5 u²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Figură ruptă: {} bucăți"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Această figură nu este dreptunghi"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} nu este pătrat, laturile trebuie să fie egale"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Perimetru {} u, cerut {} u"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Perimetru {} u; există unul mai mic"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Arie {}; există una mai mare"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "Este un gol în figură"

@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Không tìm thấy phông chữ đậm (cần gói fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "NGƯỜI CHƠI 1"
+
+msgid "2. OYUNCU"
+msgstr "NGƯỜI CHƠI 2"
+
+msgid "Yeni görev!"
+msgstr "Nhiệm vụ mới!"
+
+msgid "Önce şekil çiz!"
+msgstr "Hãy vẽ hình trước!"
+
+msgid "Yanlış şekil!"
+msgstr "Sai hình!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "ĐÒN CHÍ MẠNG!"
+
+msgid "Kritik vuruş!"
+msgstr "Đòn chí mạng!"
+
+msgid "Süre bitti!"
+msgstr "Hết giờ!"
+
+msgid "Kale yıkıldı!"
+msgstr "Lâu đài sụp đổ!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Người chơi một thắng!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Người chơi hai thắng!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Bạn cần luyện tập thêm!"
+
+msgid "TEBRİKLER!"
+msgstr "CHÚC MỪNG!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Bạn cần luyện tập nhiều hơn!"
+
+msgid "Alan Savunması"
+msgstr "Phòng thủ diện tích"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Phiên bản {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Trò chơi diện tích, chu vi và lâu đài cho hai người trên bảng cảm ứng"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Phần mềm tự do: GNU GPL 3.0 trở lên"
+
+msgid "Sistem dili"
+msgstr "Ngôn ngữ hệ thống"
+
+msgid "KAPAT"
+msgstr "ĐÓNG"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "NHIỆM VỤ {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "CHÍ MẠNG +10"
+
+msgid "Alan: {} br²"
+msgstr "Diện tích: {} đv²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Diện tích: {} đv²   Chu vi: {} đv"
+
+msgid "   ({} parça!)"
+msgstr "   ({} mảnh!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Bộ đếm tắt: tự tính diện tích"
+
+msgid "KİLİTLİ {} sn"
+msgstr "KHÓA {} giây"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "HẾT GIỜ! Lời giải mẫu:"
+
+msgid "GÖREV {}"
+msgstr "NHIỆM VỤ {}"
+
+msgid "Görev kartını oku!"
+msgstr "Đọc thẻ nhiệm vụ!"
+
+msgid "TEMİZLE"
+msgstr "DỌN"
+
+msgid "ARAÇ (değiştir)"
+msgstr "CÔNG CỤ (đổi)"
+
+msgid "ARAÇ"
+msgstr "CÔNG CỤ"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "XÂY / BẮN!"
+
+msgid "KRİTİK −{}"
+msgstr "CHÍ MẠNG −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "CHẮC CHƯA?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "{} KAZANDI!"
+msgstr "{} THẮNG!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Chế độ: {} ({})  ·  {} nhiệm vụ"
+
+msgid "Kale canı: {} / 100"
+msgstr "Sức bền lâu đài: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Hình đúng: {}  (chí mạng {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Hình sai: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Bạn chưa gửi hình nào!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Không sai câu nào!"
+
+msgid "Tekrar çalış:"
+msgstr "Ôn lại:"
+
+msgid "TEKRAR OYNA"
+msgstr "CHƠI LẠI"
+
+msgid "ANA MENÜ"
+msgstr "MENU CHÍNH"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "BỘ ĐẾM: BẬT"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "BỘ ĐẾM: TẮT"
+
+msgid "SES: AÇIK"
+msgstr "ÂM THANH: BẬT"
+
+msgid "SES: KAPALI"
+msgstr "ÂM THANH: TẮT"
+
+msgid "HAKKINDA"
+msgstr "GIỚI THIỆU"
+
+msgid "ÇIKIŞ"
+msgstr "THOÁT"
+
+msgid "ALAN SAVUNMASI"
+msgstr "PHÒNG THỦ DIỆN TÍCH"
+
+msgid "Kale İnşası"
+msgstr "Xây lâu đài"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Vẽ hình theo nhiệm vụ rồi bấm XÂY / BẮN để đánh lâu đài đối thủ!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Diện tích = a × b      Chu vi = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Trái: người chơi 1 (xanh), phải: người chơi 2 (cam). Kéo ngón tay: quét hình chữ nhật hoặc tô ô vuông."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Hình đúng gây 25 sát thương; chu vi ngắn nhất/diện tích lớn nhất hoặc dưới 3 giây: +10 CHÍ MẠNG. Sai bị khóa 1,5 giây."
+
+msgid "Aferin!"
+msgstr "Giỏi lắm!"
+
+msgid "Bravo!"
+msgstr "Hoan hô!"
+
+msgid "Harika!"
+msgstr "Tuyệt vời!"
+
+msgid "Süpersin!"
+msgstr "Bạn thật siêu!"
+
+msgid "Çok güzel!"
+msgstr "Rất tốt!"
+
+msgid "Tebrikler!"
+msgstr "Chúc mừng!"
+
+msgid "AFERİN!"
+msgstr "GIỎI LẮM!"
+
+msgid "BRAVO!"
+msgstr "HOAN HÔ!"
+
+msgid "HARİKA!"
+msgstr "TUYỆT VỜI!"
+
+msgid "SÜPERSİN!"
+msgstr "BẠN THẬT SIÊU!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "RẤT TỐT!"
+
+msgid "KOLAY"
+msgstr "DỄ"
+
+msgid "ORTA"
+msgstr "VỪA"
+
+msgid "USTA"
+msgstr "CAO THỦ"
+
+msgid "Temel alan"
+msgstr "Diện tích cơ bản"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Diện tích và chu vi"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Hình ghép, tam giác vuông"
+
+msgid "Alanı verilen kare"
+msgstr "Hình vuông và chữ nhật"
+
+msgid "ve dikdörtgenler"
+msgstr "có diện tích cho trước"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Cùng diện tích, khác chu vi;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "chu vi ngắn nhất, diện tích lớn nhất"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Hình liền khối như L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "và tam giác vuông"
+
+msgid "DİKDÖRTGEN"
+msgstr "CHỮ NHẬT"
+
+msgid "SERBEST"
+msgstr "TỰ DO"
+
+msgid "DİK ÜÇGEN"
+msgstr "TAM GIÁC VUÔNG"
+
+msgid "{} br²"
+msgstr "{} đv²"
+
+msgid "Alanı {}"
+msgstr "Diện tích {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "vẽ một hình chữ nhật"
+
+msgid "olan bir kare çiz"
+msgstr "vẽ một hình vuông"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Diện tích {}, chu vi {} đv:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "vẽ hình chữ nhật"
+
+msgid "Alanı {} olan,"
+msgstr "Diện tích {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "hình chữ nhật chu vi NGẮN NHẤT"
+
+msgid "Çevresi {} br olan,"
+msgstr "Chu vi {} đv:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "hình chữ nhật diện tích LỚN NHẤT"
+
+msgid "olan tek parça şekil"
+msgstr "hình liền một khối"
+
+msgid "Alanı {} olan"
+msgstr "Diện tích {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "vẽ một tam giác vuông"
+
+msgid "örnek şekil"
+msgstr "hình mẫu"
+
+msgid "Alan {}, istenen {}"
+msgstr "Diện tích {}, cần {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Hãy vẽ tam giác vuông từ góc đến góc"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Hãy vẽ hình bằng các ô đơn vị"
+
+msgid "{},5 br²"
+msgstr "{},5 đv²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Hình bị đứt: {} mảnh"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Hình này không phải hình chữ nhật"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} không phải hình vuông, các cạnh phải bằng nhau"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Chu vi {} đv, cần {} đv"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Chu vi {} đv; còn hình ngắn hơn"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Diện tích {}; còn hình lớn hơn"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "Có lỗ trống trong hình"

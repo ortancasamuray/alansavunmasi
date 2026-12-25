@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Жирный шрифт не найден (нужен пакет fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "ИГРОК 1"
+
+msgid "2. OYUNCU"
+msgstr "ИГРОК 2"
+
+msgid "Yeni görev!"
+msgstr "Новое задание!"
+
+msgid "Önce şekil çiz!"
+msgstr "Сначала нарисуй фигуру!"
+
+msgid "Yanlış şekil!"
+msgstr "Неверная фигура!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "КРИТИЧЕСКИЙ УДАР!"
+
+msgid "Kritik vuruş!"
+msgstr "Критический удар!"
+
+msgid "Süre bitti!"
+msgstr "Время вышло!"
+
+msgid "Kale yıkıldı!"
+msgstr "Крепость пала!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Победил первый игрок!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Победил второй игрок!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Нужно больше заниматься!"
+
+msgid "TEBRİKLER!"
+msgstr "ПОЗДРАВЛЯЕМ!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Нужно заниматься ещё больше!"
+
+msgid "Alan Savunması"
+msgstr "Оборона площади"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Версия {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Игра о площади, периметре и крепостях на двоих для сенсорной доски"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Свободная программа: GNU GPL 3.0 или новее"
+
+msgid "Sistem dili"
+msgstr "Язык системы"
+
+msgid "KAPAT"
+msgstr "ЗАКРЫТЬ"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "ЗАДАНИЕ {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "КРИТ +10"
+
+msgid "Alan: {} br²"
+msgstr "Площадь: {} ед²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Площадь: {} ед²   Периметр: {} ед"
+
+msgid "   ({} parça!)"
+msgstr "   (частей: {}!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Счётчик выключен: вычисли площадь сам"
+
+msgid "KİLİTLİ {} sn"
+msgstr "ЗАКРЫТО {} с"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "ВРЕМЯ ВЫШЛО! Пример решения:"
+
+msgid "GÖREV {}"
+msgstr "ЗАДАНИЕ {}"
+
+msgid "Görev kartını oku!"
+msgstr "Прочитай карточку задания!"
+
+msgid "TEMİZLE"
+msgstr "ОЧИСТИТЬ"
+
+msgid "ARAÇ (değiştir)"
+msgstr "ИНСТРУМЕНТ (сменить)"
+
+msgid "ARAÇ"
+msgstr "ИНСТРУМЕНТ"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "СТРОЙ / ОГОНЬ!"
+
+msgid "KRİTİK −{}"
+msgstr "КРИТ −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "УВЕРЕНЫ?"
+
+msgid "MENÜ"
+msgstr "МЕНЮ"
+
+msgid "{} KAZANDI!"
+msgstr "{} ПОБЕЖДАЕТ!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Режим: {} ({})  ·  заданий: {}"
+
+msgid "Kale canı: {} / 100"
+msgstr "Прочность крепости: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Верные фигуры: {}  (критических {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Неверные фигуры: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Ни одной фигуры не отправлено!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Ни одной ошибки!"
+
+msgid "Tekrar çalış:"
+msgstr "Повтори:"
+
+msgid "TEKRAR OYNA"
+msgstr "ИГРАТЬ СНОВА"
+
+msgid "ANA MENÜ"
+msgstr "ГЛАВНОЕ МЕНЮ"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "СЧЁТЧИК: ВКЛ"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "СЧЁТЧИК: ВЫКЛ"
+
+msgid "SES: AÇIK"
+msgstr "ЗВУК: ВКЛ"
+
+msgid "SES: KAPALI"
+msgstr "ЗВУК: ВЫКЛ"
+
+msgid "HAKKINDA"
+msgstr "О ПРОГРАММЕ"
+
+msgid "ÇIKIŞ"
+msgstr "ВЫХОД"
+
+msgid "ALAN SAVUNMASI"
+msgstr "ОБОРОНА ПЛОЩАДИ"
+
+msgid "Kale İnşası"
+msgstr "Строим крепость"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Нарисуй нужную фигуру и кнопкой СТРОЙ / ОГОНЬ ударь по крепости соперника!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Площадь = a × b      Периметр = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Слева игрок 1 (синий), справа игрок 2 (оранжевый). Веди пальцем: растяни прямоугольник или закрась клетки."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Верная фигура — 25 урона; наименьший периметр/наибольшая площадь или быстрее 3 с — +10 КРИТ. Ошибка закрывает на 1,5 с."
+
+msgid "Aferin!"
+msgstr "Молодец!"
+
+msgid "Bravo!"
+msgstr "Браво!"
+
+msgid "Harika!"
+msgstr "Отлично!"
+
+msgid "Süpersin!"
+msgstr "Ты супер!"
+
+msgid "Çok güzel!"
+msgstr "Очень хорошо!"
+
+msgid "Tebrikler!"
+msgstr "Поздравляем!"
+
+msgid "AFERİN!"
+msgstr "МОЛОДЕЦ!"
+
+msgid "BRAVO!"
+msgstr "БРАВО!"
+
+msgid "HARİKA!"
+msgstr "ОТЛИЧНО!"
+
+msgid "SÜPERSİN!"
+msgstr "ТЫ СУПЕР!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "ОЧЕНЬ ХОРОШО!"
+
+msgid "KOLAY"
+msgstr "ЛЕГКО"
+
+msgid "ORTA"
+msgstr "СРЕДНЕ"
+
+msgid "USTA"
+msgstr "МАСТЕР"
+
+msgid "Temel alan"
+msgstr "Простая площадь"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Площадь и периметр"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Составная фигура, треугольник"
+
+msgid "Alanı verilen kare"
+msgstr "Квадраты и прямоугольники"
+
+msgid "ve dikdörtgenler"
+msgstr "заданной площади"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Та же площадь, другой периметр;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "наименьший периметр, наибольшая площадь"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Цельные фигуры вроде L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "и прямоугольный треугольник"
+
+msgid "DİKDÖRTGEN"
+msgstr "ПРЯМОУГОЛЬНИК"
+
+msgid "SERBEST"
+msgstr "СВОБОДНО"
+
+msgid "DİK ÜÇGEN"
+msgstr "ПРЯМОУГ. ТРЕУГОЛЬНИК"
+
+msgid "{} br²"
+msgstr "{} ед²"
+
+msgid "Alanı {}"
+msgstr "Площадь {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "нарисуй прямоугольник"
+
+msgid "olan bir kare çiz"
+msgstr "нарисуй квадрат"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Площадь {}, периметр {} ед:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "нарисуй прямоугольник"
+
+msgid "Alanı {} olan,"
+msgstr "Площадь {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "НАИМЕНЬШИЙ периметр"
+
+msgid "Çevresi {} br olan,"
+msgstr "Периметр {} ед:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "НАИБОЛЬШАЯ площадь"
+
+msgid "olan tek parça şekil"
+msgstr "цельная фигура"
+
+msgid "Alanı {} olan"
+msgstr "Площадь {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "нарисуй прямоугольный треугольник"
+
+msgid "örnek şekil"
+msgstr "пример фигуры"
+
+msgid "Alan {}, istenen {}"
+msgstr "Площадь {}, нужно {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Нарисуй прямоугольный треугольник от угла до угла"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Нарисуй фигуру единичными клетками"
+
+msgid "{},5 br²"
+msgstr "{},5 ед²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Фигура распалась, частей: {}"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Это не прямоугольник"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} — не квадрат, стороны должны быть равны"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Периметр {} ед, нужно {} ед"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Периметр {} ед; можно меньше"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Площадь {}; можно больше"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "Внутри фигуры есть дыра"

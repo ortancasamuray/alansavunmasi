@@ -3,6 +3,7 @@
 //! Her görevin bir **örnek çözümü** de üretilir; böylece her görevin 12 × 8
 //! ızgarada çözülebildiği garanti olur, süre dolunca örnek çözüm gösterilir.
 
+use bacak_dil::trt;
 use crate::geometry_eval::{analyze, Analysis};
 use crate::grid::{Grid, GH, GW};
 
@@ -128,27 +129,27 @@ pub fn max_area_rect(perim: u32) -> (u32, u32) {
 }
 
 fn br2(n: u32) -> String {
-    format!("{n} br²")
+    trt("{} br²", &[&n])
 }
 
 impl Task {
     /// Görev kartındaki iki satır.
     pub fn lines(&self) -> (String, String) {
         match self.kind {
-            Kind::Rect { area } => (format!("Alanı {}", br2(area)), "olan bir dikdörtgen çiz".into()),
-            Kind::Square { area } => (format!("Alanı {}", br2(area)), "olan bir kare çiz".into()),
-            Kind::RectAP { area, perim } => (format!("Alanı {}, çevresi {perim} br", br2(area)), "olan dikdörtgen çiz".into()),
-            Kind::MinPerim { area } => (format!("Alanı {} olan,", br2(area)), "çevresi EN KISA dikdörtgen".into()),
-            Kind::MaxArea { perim } => (format!("Çevresi {perim} br olan,"), "alanı EN BÜYÜK dikdörtgen".into()),
-            Kind::Shape { area, perim } => (format!("Alanı {}, çevresi {perim} br", br2(area)), "olan tek parça şekil".into()),
-            Kind::Triangle { area2 } => (format!("Alanı {} olan", half(area2)), "bir dik üçgen çiz".into()),
+            Kind::Rect { area } => (trt("Alanı {}", &[&br2(area)]), "olan bir dikdörtgen çiz".into()),
+            Kind::Square { area } => (trt("Alanı {}", &[&br2(area)]), "olan bir kare çiz".into()),
+            Kind::RectAP { area, perim } => (trt("Alanı {}, çevresi {} br", &[&br2(area), &perim]), "olan dikdörtgen çiz".into()),
+            Kind::MinPerim { area } => (trt("Alanı {} olan,", &[&br2(area)]), "çevresi EN KISA dikdörtgen".into()),
+            Kind::MaxArea { perim } => (trt("Çevresi {} br olan,", &[&perim]), "alanı EN BÜYÜK dikdörtgen".into()),
+            Kind::Shape { area, perim } => (trt("Alanı {}, çevresi {} br", &[&br2(area), &perim]), "olan tek parça şekil".into()),
+            Kind::Triangle { area2 } => (trt("Alanı {} olan", &[&half(area2)]), "bir dik üçgen çiz".into()),
         }
     }
 
     /// Sonuç ekranındaki kısa özet.
     pub fn short(&self) -> String {
         let (a, b) = self.lines();
-        format!("{a} {b} → {}", self.example_text())
+        trt("{} {} → {}", &[&a, &b, &self.example_text()])
     }
 
     pub fn example_text(&self) -> String {
@@ -194,7 +195,7 @@ impl Task {
                 if w * h == area2 {
                     Verdict::Ok
                 } else {
-                    Verdict::Wrong(format!("Alan {w} × {h} ÷ 2 = {}, istenen {}", half(w * h), half(area2)))
+                    Verdict::Wrong(trt("Alan {}, istenen {}", &[&format!("{w} × {h} ÷ 2 = {}", half(w * h)), &half(area2)]))
                 }
             }
             (Kind::Triangle { .. }, Drawn::Cells(g)) => {
@@ -220,14 +221,14 @@ fn half(area2: u32) -> String {
     if area2 % 2 == 0 {
         br2(area2 / 2)
     } else {
-        format!("{},5 br²", area2 / 2)
+        trt("{},5 br²", &[&(area2 / 2)])
     }
 }
 
 fn judge_cells(kind: Kind, a: &Analysis) -> Verdict {
     let wrong = |s: String| Verdict::Wrong(s);
     if a.components > 1 {
-        return wrong(format!("Şekil kopuk: {} parça", a.components));
+        return wrong(trt("Şekil kopuk: {} parça", &[&a.components]));
     }
     let need_rect = !matches!(kind, Kind::Shape { .. });
     if need_rect && !a.is_rect {
@@ -237,41 +238,41 @@ fn judge_cells(kind: Kind, a: &Analysis) -> Verdict {
     match kind {
         Kind::Rect { area } => {
             if a.area != area {
-                return wrong(format!("Alan {w} × {h} = {}, istenen {}", a.area, area));
+                return wrong(trt("Alan {}, istenen {}", &[&format!("{w} × {h} = {}", a.area), &area]));
             }
         }
         Kind::Square { area } => {
             if w != h {
-                return wrong(format!("{w} × {h} kare değil, kenarlar eşit olmalı"));
+                return wrong(trt("{} × {} kare değil, kenarlar eşit olmalı", &[&w, &h]));
             }
             if a.area != area {
-                return wrong(format!("Alan {w} × {h} = {}, istenen {}", a.area, area));
+                return wrong(trt("Alan {}, istenen {}", &[&format!("{w} × {h} = {}", a.area), &area]));
             }
         }
         Kind::RectAP { area, perim } => {
             if a.area != area {
-                return wrong(format!("Alan {}, istenen {}", a.area, area));
+                return wrong(trt("Alan {}, istenen {}", &[&a.area, &area]));
             }
             if a.perimeter != perim {
-                return wrong(format!("Çevre {} br, istenen {perim} br", a.perimeter));
+                return wrong(trt("Çevre {} br, istenen {} br", &[&a.perimeter, &perim]));
             }
         }
         Kind::MinPerim { area } => {
             if a.area != area {
-                return wrong(format!("Alan {}, istenen {}", a.area, area));
+                return wrong(trt("Alan {}, istenen {}", &[&a.area, &area]));
             }
             let (bw, bh) = min_rect_perim(area).unwrap_or((w, h));
             if a.perimeter != 2 * (bw + bh) {
-                return wrong(format!("Çevre {} br; daha kısası var", a.perimeter));
+                return wrong(trt("Çevre {} br; daha kısası var", &[&a.perimeter]));
             }
         }
         Kind::MaxArea { perim } => {
             if a.perimeter != perim {
-                return wrong(format!("Çevre {} br, istenen {perim} br", a.perimeter));
+                return wrong(trt("Çevre {} br, istenen {} br", &[&a.perimeter, &perim]));
             }
             let (bw, bh) = max_area_rect(perim);
             if a.area != bw * bh {
-                return wrong(format!("Alan {}; daha büyüğü var", a.area));
+                return wrong(trt("Alan {}; daha büyüğü var", &[&a.area]));
             }
         }
         Kind::Shape { area, perim } => {
@@ -279,10 +280,10 @@ fn judge_cells(kind: Kind, a: &Analysis) -> Verdict {
                 return wrong("Şeklin içinde boşluk var".into());
             }
             if a.area != area {
-                return wrong(format!("Alan {}, istenen {}", a.area, area));
+                return wrong(trt("Alan {}, istenen {}", &[&a.area, &area]));
             }
             if a.perimeter != perim {
-                return wrong(format!("Çevre {} br, istenen {perim} br", a.perimeter));
+                return wrong(trt("Çevre {} br, istenen {} br", &[&a.perimeter, &perim]));
             }
         }
         Kind::Triangle { .. } => unreachable!(),

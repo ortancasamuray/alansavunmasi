@@ -339,7 +339,7 @@ impl Game {
         match self.state {
             State::Menu => {
                 if self.about {
-                    if crate::hakkinda::kapat(crate::render::W, crate::render::H, 1.0).contains(pos) {
+                    if crate::hakkinda::dokun(crate::render::W, crate::render::H, 1.0, pos.x, pos.y) {
                         self.about = false;
                         self.sfx(Sfx::Tap);
                     }

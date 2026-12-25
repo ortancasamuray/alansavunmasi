@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "找不到粗体字体（需要安装 fonts-dejavu-core 软件包）"
+
+msgid "1. OYUNCU"
+msgstr "玩家 1"
+
+msgid "2. OYUNCU"
+msgstr "玩家 2"
+
+msgid "Yeni görev!"
+msgstr "新任务！"
+
+msgid "Önce şekil çiz!"
+msgstr "先画图形！"
+
+msgid "Yanlış şekil!"
+msgstr "图形不对！"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "暴击！"
+
+msgid "Kritik vuruş!"
+msgstr "暴击！"
+
+msgid "Süre bitti!"
+msgstr "时间到！"
+
+msgid "Kale yıkıldı!"
+msgstr "城堡倒塌了！"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "玩家一获胜！"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "玩家二获胜！"
+
+msgid "Çok çalışmalısın!"
+msgstr "还要多练习！"
+
+msgid "TEBRİKLER!"
+msgstr "恭喜！"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "还要多多练习！"
+
+msgid "Alan Savunması"
+msgstr "面积保卫战"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "版本 {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "适用于触控白板的双人面积、周长与城堡游戏"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "自由软件：GNU GPL 3.0 或更高版本"
+
+msgid "Sistem dili"
+msgstr "系统语言"
+
+msgid "KAPAT"
+msgstr "关闭"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "任务 {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "暴击 +10"
+
+msgid "Alan: {} br²"
+msgstr "面积：{} 单位²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "面积：{} 单位²   周长：{} 单位"
+
+msgid "   ({} parça!)"
+msgstr "   （{} 块！）"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "实时计数已关：自己算面积"
+
+msgid "KİLİTLİ {} sn"
+msgstr "锁定 {} 秒"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "时间到！参考答案："
+
+msgid "GÖREV {}"
+msgstr "任务 {}"
+
+msgid "Görev kartını oku!"
+msgstr "看任务卡！"
+
+msgid "TEMİZLE"
+msgstr "清空"
+
+msgid "ARAÇ (değiştir)"
+msgstr "工具（更换）"
+
+msgid "ARAÇ"
+msgstr "工具"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "建造 / 开火！"
+
+msgid "KRİTİK −{}"
+msgstr "暴击 −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "确定吗？"
+
+msgid "MENÜ"
+msgstr "菜单"
+
+msgid "{} KAZANDI!"
+msgstr "{} 获胜！"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "模式：{}（{}）  ·  {} 个任务"
+
+msgid "Kale canı: {} / 100"
+msgstr "城堡生命：{} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "正确图形：{}  （暴击 {}）"
+
+msgid "Yanlış şekil: {}"
+msgstr "错误图形：{}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "你一个图形都没提交！"
+
+msgid "Hiç yanlış yok!"
+msgstr "一题都没错！"
+
+msgid "Tekrar çalış:"
+msgstr "再练练："
+
+msgid "TEKRAR OYNA"
+msgstr "再玩一次"
+
+msgid "ANA MENÜ"
+msgstr "主菜单"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "实时计数：开"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "实时计数：关"
+
+msgid "SES: AÇIK"
+msgstr "声音：开"
+
+msgid "SES: KAPALI"
+msgstr "声音：关"
+
+msgid "HAKKINDA"
+msgstr "关于"
+
+msgid "ÇIKIŞ"
+msgstr "退出"
+
+msgid "ALAN SAVUNMASI"
+msgstr "面积保卫战"
+
+msgid "Kale İnşası"
+msgstr "建造城堡"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "在网格上画出任务图形，用“建造 / 开火”击中对手城堡！"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "面积 = a × b      周长 = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "左侧玩家 1（蓝），右侧玩家 2（橙）。拖动手指：拉出长方形或涂方格。"
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "图形正确造成 25 伤害；周长最短/面积最大或 3 秒内完成 +10 暴击。图形错误锁定 1.5 秒。"
+
+msgid "Aferin!"
+msgstr "干得好！"
+
+msgid "Bravo!"
+msgstr "太棒了！"
+
+msgid "Harika!"
+msgstr "真精彩！"
+
+msgid "Süpersin!"
+msgstr "你真厉害！"
+
+msgid "Çok güzel!"
+msgstr "非常好！"
+
+msgid "Tebrikler!"
+msgstr "恭喜！"
+
+msgid "AFERİN!"
+msgstr "干得好！"
+
+msgid "BRAVO!"
+msgstr "太棒了！"
+
+msgid "HARİKA!"
+msgstr "真精彩！"
+
+msgid "SÜPERSİN!"
+msgstr "你真厉害！"
+
+msgid "ÇOK GÜZEL!"
+msgstr "非常好！"
+
+msgid "KOLAY"
+msgstr "简单"
+
+msgid "ORTA"
+msgstr "中等"
+
+msgid "USTA"
+msgstr "大师"
+
+msgid "Temel alan"
+msgstr "基本面积"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "面积与周长的关系"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "组合图形、直角三角形"
+
+msgid "Alanı verilen kare"
+msgstr "给定面积的正方形"
+
+msgid "ve dikdörtgenler"
+msgstr "和长方形"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "面积相同，周长不同；"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "周长最短，面积最大"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "L、T 等整块图形"
+
+msgid "ve köşeden dik üçgen"
+msgstr "和直角三角形"
+
+msgid "DİKDÖRTGEN"
+msgstr "长方形"
+
+msgid "SERBEST"
+msgstr "自由"
+
+msgid "DİK ÜÇGEN"
+msgstr "直角三角形"
+
+msgid "{} br²"
+msgstr "{} 单位²"
+
+msgid "Alanı {}"
+msgstr "面积 {}："
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "画一个长方形"
+
+msgid "olan bir kare çiz"
+msgstr "画一个正方形"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "面积 {}，周长 {} 单位："
+
+msgid "olan dikdörtgen çiz"
+msgstr "画出这个长方形"
+
+msgid "Alanı {} olan,"
+msgstr "面积 {}："
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "周长最短的长方形"
+
+msgid "Çevresi {} br olan,"
+msgstr "周长 {} 单位："
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "面积最大的长方形"
+
+msgid "olan tek parça şekil"
+msgstr "整块图形"
+
+msgid "Alanı {} olan"
+msgstr "面积 {}："
+
+msgid "bir dik üçgen çiz"
+msgstr "画一个直角三角形"
+
+msgid "örnek şekil"
+msgstr "示例图形"
+
+msgid "Alan {}, istenen {}"
+msgstr "面积 {}，要求 {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "要从角到角画直角三角形"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "要用单位方格画图形"
+
+msgid "{},5 br²"
+msgstr "{}.5 单位²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "图形断开：{} 块"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "这个图形不是长方形"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} 不是正方形，边长必须相等"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "周长 {} 单位，要求 {} 单位"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "周长 {} 单位；还有更短的"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "面积 {}；还有更大的"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "图形里有空洞"

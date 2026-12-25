@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Nie znaleziono pogrubionej czcionki (potrzebny pakiet fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "GRACZ 1"
+
+msgid "2. OYUNCU"
+msgstr "GRACZ 2"
+
+msgid "Yeni görev!"
+msgstr "Nowe zadanie!"
+
+msgid "Önce şekil çiz!"
+msgstr "Najpierw narysuj figurę!"
+
+msgid "Yanlış şekil!"
+msgstr "Zła figura!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "CIOS KRYTYCZNY!"
+
+msgid "Kritik vuruş!"
+msgstr "Cios krytyczny!"
+
+msgid "Süre bitti!"
+msgstr "Koniec czasu!"
+
+msgid "Kale yıkıldı!"
+msgstr "Zamek padł!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Wygrywa pierwszy gracz!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Wygrywa drugi gracz!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Musisz poćwiczyć!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATULACJE!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Musisz więcej ćwiczyć!"
+
+msgid "Alan Savunması"
+msgstr "Obrona pola"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Wersja {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Gra o polu, obwodzie i zamkach dla dwojga na tablicę dotykową"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Wolne oprogramowanie: GNU GPL 3.0 lub nowsza"
+
+msgid "Sistem dili"
+msgstr "Język systemu"
+
+msgid "KAPAT"
+msgstr "ZAMKNIJ"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "ZADANIE {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "KRYTYCZNY +10"
+
+msgid "Alan: {} br²"
+msgstr "Pole: {} j²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Pole: {} j²   Obwód: {} j"
+
+msgid "   ({} parça!)"
+msgstr "   (części: {}!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Licznik wyłączony: oblicz pole samodzielnie"
+
+msgid "KİLİTLİ {} sn"
+msgstr "BLOKADA {} s"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "KONIEC CZASU! Przykładowe rozwiązanie:"
+
+msgid "GÖREV {}"
+msgstr "ZADANIE {}"
+
+msgid "Görev kartını oku!"
+msgstr "Przeczytaj kartę zadania!"
+
+msgid "TEMİZLE"
+msgstr "WYCZYŚĆ"
+
+msgid "ARAÇ (değiştir)"
+msgstr "NARZĘDZIE (zmień)"
+
+msgid "ARAÇ"
+msgstr "NARZĘDZIE"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "BUDUJ / OGNIA!"
+
+msgid "KRİTİK −{}"
+msgstr "KRYTYCZNY −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "NA PEWNO?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "{} KAZANDI!"
+msgstr "{} WYGRYWA!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Tryb: {} ({})  ·  zadania: {}"
+
+msgid "Kale canı: {} / 100"
+msgstr "Życie zamku: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Dobre figury: {}  (krytyczne {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Złe figury: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Nie wysłano żadnej figury!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Ani jednego błędu!"
+
+msgid "Tekrar çalış:"
+msgstr "Powtórz:"
+
+msgid "TEKRAR OYNA"
+msgstr "ZAGRAJ JESZCZE RAZ"
+
+msgid "ANA MENÜ"
+msgstr "MENU GŁÓWNE"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "LICZNIK: WŁ."
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "LICZNIK: WYŁ."
+
+msgid "SES: AÇIK"
+msgstr "DŹWIĘK: WŁ."
+
+msgid "SES: KAPALI"
+msgstr "DŹWIĘK: WYŁ."
+
+msgid "HAKKINDA"
+msgstr "O PROGRAMIE"
+
+msgid "ÇIKIŞ"
+msgstr "WYJŚCIE"
+
+msgid "ALAN SAVUNMASI"
+msgstr "OBRONA POLA"
+
+msgid "Kale İnşası"
+msgstr "Budowa zamku"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Narysuj zadaną figurę i przyciskiem BUDUJ / OGNIA traf zamek rywala!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Pole = a × b      Obwód = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Po lewej gracz 1 (niebieski), po prawej gracz 2 (pomarańczowy). Przeciągnij palcem: rozciągnij prostokąt lub zamaluj kratki."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Dobra figura: 25 obrażeń; najkrótszy obwód/największe pole lub poniżej 3 s: +10 KRYTYCZNY. Zła figura blokuje na 1,5 s."
+
+msgid "Aferin!"
+msgstr "Dobra robota!"
+
+msgid "Bravo!"
+msgstr "Brawo!"
+
+msgid "Harika!"
+msgstr "Wspaniale!"
+
+msgid "Süpersin!"
+msgstr "Super!"
+
+msgid "Çok güzel!"
+msgstr "Bardzo ładnie!"
+
+msgid "Tebrikler!"
+msgstr "Gratulacje!"
+
+msgid "AFERİN!"
+msgstr "DOBRA ROBOTA!"
+
+msgid "BRAVO!"
+msgstr "BRAWO!"
+
+msgid "HARİKA!"
+msgstr "WSPANIALE!"
+
+msgid "SÜPERSİN!"
+msgstr "SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "BARDZO ŁADNIE!"
+
+msgid "KOLAY"
+msgstr "ŁATWY"
+
+msgid "ORTA"
+msgstr "ŚREDNI"
+
+msgid "USTA"
+msgstr "MISTRZ"
+
+msgid "Temel alan"
+msgstr "Podstawowe pole"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Pole i obwód"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Figura złożona, trójkąt"
+
+msgid "Alanı verilen kare"
+msgstr "Kwadraty i prostokąty"
+
+msgid "ve dikdörtgenler"
+msgstr "o danym polu"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "To samo pole, inny obwód;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "najkrótszy obwód, największe pole"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Spójne figury jak L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "i trójkąt prostokątny"
+
+msgid "DİKDÖRTGEN"
+msgstr "PROSTOKĄT"
+
+msgid "SERBEST"
+msgstr "DOWOLNA"
+
+msgid "DİK ÜÇGEN"
+msgstr "TRÓJKĄT PROSTOKĄTNY"
+
+msgid "{} br²"
+msgstr "{} j²"
+
+msgid "Alanı {}"
+msgstr "Pole {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "narysuj prostokąt"
+
+msgid "olan bir kare çiz"
+msgstr "narysuj kwadrat"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Pole {}, obwód {} j:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "narysuj prostokąt"
+
+msgid "Alanı {} olan,"
+msgstr "Pole {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "prostokąt o NAJMNIEJSZYM obwodzie"
+
+msgid "Çevresi {} br olan,"
+msgstr "Obwód {} j:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "prostokąt o NAJWIĘKSZYM polu"
+
+msgid "olan tek parça şekil"
+msgstr "spójna figura"
+
+msgid "Alanı {} olan"
+msgstr "Pole {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "narysuj trójkąt prostokątny"
+
+msgid "örnek şekil"
+msgstr "przykładowa figura"
+
+msgid "Alan {}, istenen {}"
+msgstr "Pole {}, potrzeba {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Narysuj trójkąt prostokątny od rogu do rogu"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Narysuj figurę z kratek jednostkowych"
+
+msgid "{},5 br²"
+msgstr "{},5 j²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Figura się rozpada, części: {}"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Ta figura nie jest prostokątem"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} to nie kwadrat, boki muszą być równe"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Obwód {} j, potrzeba {} j"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Obwód {} j; da się krótszy"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Pole {}; da się większe"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "W figurze jest dziura"

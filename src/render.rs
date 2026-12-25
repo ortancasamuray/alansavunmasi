@@ -4,6 +4,7 @@
 //! Her şey 1920×1080'lik sanal düzlemde çizilir. Üst %25 (0–270) savaş
 //! şeridi, alt %75 (270–1080) iki oyuncunun inşa alanıdır.
 
+use bacak_dil::trt;
 use crate::canvas::{hex, hexa, mix, v2, Align, Canvas, V2};
 use crate::combat::{debris, flight, projectile, rise, ATTACK_TIME, IMPACT, MAX_HP};
 use crate::game::{Game, State, Tri, CRUMBLE, INTRO, OVER_LOCK, P_COLORS, P_NAMES, StrokeKind};
@@ -291,7 +292,7 @@ fn draw_card(c: &mut Canvas, g: &Game) {
     c.rrect(x + 6.0, y + 8.0, w, h, 22.0, hexa(0x000000, 0.45));
     c.vgrad(x, y, w, h, 22.0, hex(0xFEF3C7), hex(0xFCD98A));
     c.rrect_stroke(x, y, w, h, 22.0, 5.0, hex(0x7C4A1E));
-    c.text(&format!("GÖREV {}  ·  {}", g.task_no, g.difficulty.label()), x + 26.0, y + 28.0, 26.0, hex(0x7C4A1E), Align::Left);
+    c.text(&trt("GÖREV {}  ·  {}", &[&g.task_no, &g.difficulty.label()]), x + 26.0, y + 28.0, 26.0, hex(0x7C4A1E), Align::Left);
     let left = g.time_left();
     let urgent = left < 10.0 && g.state == State::Building;
     c.text(&format!("{}:{:02}", left as u32 / 60, left as u32 % 60), x + w - 26.0, y + 28.0, 28.0, hex(if urgent { 0xDC2626 } else { 0x7C4A1E }), Align::Right);
@@ -430,13 +431,13 @@ fn draw_half(c: &mut Canvas, g: &Game, p: usize) {
                 let (w, h) = t.legs();
                 let a2 = w * h;
                 let area = if a2 % 2 == 0 { format!("{}", a2 / 2) } else { format!("{},5", a2 / 2) };
-                format!("Alan: {w} × {h} ÷ 2 = {area} br²")
+                trt("Alan: {} br²", &[&format!("{w} × {h} ÷ 2 = {area}")])
             }
             _ => {
                 let a = analyze(&b.grid);
-                let mut s = format!("Alan: {} br²   Çevre: {} br", a.area, a.perimeter);
+                let mut s = trt("Alan: {} br²   Çevre: {} br", &[&a.area, &a.perimeter]);
                 if a.components > 1 {
-                    s.push_str(&format!("   ({} parça!)", a.components));
+                    s.push_str(&trt("   ({} parça!)", &[&a.components]));
                 }
                 s
             }
@@ -446,7 +447,7 @@ fn draw_half(c: &mut Canvas, g: &Game, p: usize) {
         c.text("Canlı sayaç kapalı: alanı kendin hesapla", ox + GRID_X, 298.0, 26.0, hexa(WHITE, 0.55), Align::Left);
     }
     if b.lock > 0.0 {
-        c.text(&format!("KİLİTLİ {:.1} sn", b.lock).replace('.', ","), ox + HALF_W - 30.0, 298.0, 30.0, hex(0xFF6B6B), Align::Right);
+        c.text(&trt("KİLİTLİ {} sn", &[&format!("{:.1}", b.lock)]).replace('.', ","), ox + HALF_W - 30.0, 298.0, 30.0, hex(0xFF6B6B), Align::Right);
     }
 
     // köşe noktaları (üçgen aracı)
@@ -524,12 +525,12 @@ fn draw_half(c: &mut Canvas, g: &Game, p: usize) {
                 c.rrect(o.x + 20.0, o.y + 12.0, gw - 40.0, 100.0, 16.0, hexa(INK, 0.9));
                 c.text_outline("SÜRE DOLDU! Örnek çözüm:", o.x + gw / 2.0, o.y + 42.0, 38.0, hex(0xFF8C00), hex(INK), Align::Center);
                 let (l1, l2) = r.lines();
-                c.text(&format!("{l1} {l2}"), o.x + gw / 2.0, o.y + 86.0, 26.0, hex(WHITE), Align::Center);
+                c.text(&trt("{} {}", &[&l1, &l2]), o.x + gw / 2.0, o.y + 86.0, 26.0, hex(WHITE), Align::Center);
                 c.rrect(o.x + gw / 2.0 - 120.0, o.y + gh - 64.0, 240.0, 60.0, 16.0, hexa(INK, 0.9));
                 c.text_outline(&r.example_text(), o.x + gw / 2.0, o.y + gh - 34.0, 40.0, hex(YELLOW), hex(INK), Align::Center);
             } else {
                 let a = (1.0 - (t / INTRO)).clamp(0.3, 1.0);
-                c.text_outline(&format!("GÖREV {}", g.task_no), o.x + gw / 2.0, o.y + gh / 2.0 - 30.0, 96.0, hexa(YELLOW, a), hexa(INK, a), Align::Center);
+                c.text_outline(&trt("GÖREV {}", &[&g.task_no]), o.x + gw / 2.0, o.y + gh / 2.0 - 30.0, 96.0, hexa(YELLOW, a), hexa(INK, a), Align::Center);
                 c.text("Görev kartını oku!", o.x + gw / 2.0, o.y + gh / 2.0 + 50.0, 40.0, hexa(WHITE, a), Align::Center);
             }
         }
@@ -589,7 +590,7 @@ fn draw_attack(c: &mut Canvas, g: &Game) {
             c.circle(to.x, to.y, 60.0 + k * 300.0, hexa(0xFDE047, 0.6 * (1.0 - k * 4.0)));
         }
         let dmg = crate::combat::damage(crit);
-        let txt = if crit { format!("KRİTİK −{dmg:.0}") } else { format!("−{dmg:.0}") };
+        let txt = if crit { trt("KRİTİK −{}", &[&format!("{:.0}", dmg)]) } else { format!("−{dmg:.0}") };
         c.text_outline(&txt, to.x, 165.0 - k * 50.0, 64.0, hexa(if crit { 0xFDE047 } else { WHITE }, 1.0 - k * 0.6), hexa(0xB91C1C, 1.0 - k * 0.6), Align::Center);
     }
 }
@@ -618,8 +619,8 @@ fn draw_play(c: &mut Canvas, g: &Game) {
 
 fn draw_over(c: &mut Canvas, g: &Game, winner: usize, t: f32) {
     c.rect(0.0, 0.0, W, H, hexa(0x060A16, 0.9 * (t / 0.4).min(1.0)));
-    c.text_outline(&format!("{} KAZANDI!", P_NAMES[winner]), W / 2.0, 110.0, 104.0, hex(YELLOW), hex(P_COLORS[winner].0), Align::Center);
-    c.text(&format!("Mod: {} ({})  ·  {} görev", g.difficulty.label(), g.difficulty.subtitle(), g.task_no), W / 2.0, 200.0, 36.0, hexa(WHITE, 0.85), Align::Center);
+    c.text_outline(&trt("{} KAZANDI!", &[&P_NAMES[winner]]), W / 2.0, 110.0, 104.0, hex(YELLOW), hex(P_COLORS[winner].0), Align::Center);
+    c.text(&trt("Mod: {} ({})  ·  {} görev", &[&g.difficulty.label(), &g.difficulty.subtitle(), &g.task_no]), W / 2.0, 200.0, 36.0, hexa(WHITE, 0.85), Align::Center);
     for p in 0..2 {
         let b = &g.builders[p];
         let x = if p == 0 { W * 0.26 } else { W * 0.74 };
@@ -634,9 +635,9 @@ fn draw_over(c: &mut Canvas, g: &Game, winner: usize, t: f32) {
         }
         y += 56.0;
         for row in [
-            format!("Kale canı: {:.0} / 100", g.castles[p].hp),
-            format!("Doğru şekil: {}  (kritik {})", b.hits, b.crits),
-            format!("Yanlış şekil: {}", b.wrong),
+            trt("Kale canı: {} / 100", &[&format!("{:.0}", g.castles[p].hp)]),
+            trt("Doğru şekil: {}  (kritik {})", &[&b.hits, &b.crits]),
+            trt("Yanlış şekil: {}", &[&b.wrong]),
         ] {
             c.text(&row, x, y, 38.0, hex(WHITE), Align::Center);
             y += 52.0;

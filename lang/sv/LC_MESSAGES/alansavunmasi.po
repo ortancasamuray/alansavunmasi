@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: sv\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fet stil hittades inte (paketet fonts-dejavu-core måste vara installerat)"
+
+msgid "1. OYUNCU"
+msgstr "SPELARE 1"
+
+msgid "2. OYUNCU"
+msgstr "SPELARE 2"
+
+msgid "Yeni görev!"
+msgstr "Nytt uppdrag!"
+
+msgid "Önce şekil çiz!"
+msgstr "Rita en figur först!"
+
+msgid "Yanlış şekil!"
+msgstr "Fel figur!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "KRITISK TRÄFF!"
+
+msgid "Kritik vuruş!"
+msgstr "Kritisk träff!"
+
+msgid "Süre bitti!"
+msgstr "Tiden är ute!"
+
+msgid "Kale yıkıldı!"
+msgstr "Borgen har fallit!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Spelare ett vann!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Spelare två vann!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Du behöver öva mer!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATTIS!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Du behöver öva ännu mer!"
+
+msgid "Alan Savunması"
+msgstr "Areaförsvaret"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Spel om area, omkrets och borgar för två på pektavla"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Fri programvara: GNU GPL 3.0 eller senare"
+
+msgid "Sistem dili"
+msgstr "Systemspråk"
+
+msgid "KAPAT"
+msgstr "STÄNG"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "UPPDRAG {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "KRITISK +10"
+
+msgid "Alan: {} br²"
+msgstr "Area: {} ae"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Area: {} ae   Omkrets: {} le"
+
+msgid "   ({} parça!)"
+msgstr "   ({} delar!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Räknaren av: räkna ut arean själv"
+
+msgid "KİLİTLİ {} sn"
+msgstr "LÅST {} s"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "TIDEN UTE! Exempellösning:"
+
+msgid "GÖREV {}"
+msgstr "UPPDRAG {}"
+
+msgid "Görev kartını oku!"
+msgstr "Läs uppdragskortet!"
+
+msgid "TEMİZLE"
+msgstr "TÖM"
+
+msgid "ARAÇ (değiştir)"
+msgstr "VERKTYG (byt)"
+
+msgid "ARAÇ"
+msgstr "VERKTYG"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "BYGG / ELD!"
+
+msgid "KRİTİK −{}"
+msgstr "KRITISK −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "SÄKERT?"
+
+msgid "MENÜ"
+msgstr "MENY"
+
+msgid "{} KAZANDI!"
+msgstr "{} VANN!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Läge: {} ({})  ·  {} uppdrag"
+
+msgid "Kale canı: {} / 100"
+msgstr "Borgens styrka: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Rätt figurer: {}  (kritiska {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Fel figurer: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Du skickade ingen figur!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Inte ett enda fel!"
+
+msgid "Tekrar çalış:"
+msgstr "Öva igen:"
+
+msgid "TEKRAR OYNA"
+msgstr "SPELA IGEN"
+
+msgid "ANA MENÜ"
+msgstr "HUVUDMENY"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "RÄKNARE: PÅ"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "RÄKNARE: AV"
+
+msgid "SES: AÇIK"
+msgstr "LJUD: PÅ"
+
+msgid "SES: KAPALI"
+msgstr "LJUD: AV"
+
+msgid "HAKKINDA"
+msgstr "OM"
+
+msgid "ÇIKIŞ"
+msgstr "AVSLUTA"
+
+msgid "ALAN SAVUNMASI"
+msgstr "AREAFÖRSVARET"
+
+msgid "Kale İnşası"
+msgstr "Borgbygge"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Rita figuren i uppdraget och träffa motståndarens borg med BYGG / ELD!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Area = a × b      Omkrets = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Vänster: spelare 1 (blå), höger: spelare 2 (orange). Dra med fingret: dra upp en rektangel eller måla rutor."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Rätt figur 25 skada; kortaste omkrets/största area eller under 3 s ger +10 KRITISK. Fel figur låser 1,5 s."
+
+msgid "Aferin!"
+msgstr "Bra jobbat!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Underbart!"
+
+msgid "Süpersin!"
+msgstr "Du är super!"
+
+msgid "Çok güzel!"
+msgstr "Mycket fint!"
+
+msgid "Tebrikler!"
+msgstr "Grattis!"
+
+msgid "AFERİN!"
+msgstr "BRA JOBBAT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "UNDERBART!"
+
+msgid "SÜPERSİN!"
+msgstr "DU ÄR SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MYCKET FINT!"
+
+msgid "KOLAY"
+msgstr "LÄTT"
+
+msgid "ORTA"
+msgstr "MEDEL"
+
+msgid "USTA"
+msgstr "MÄSTARE"
+
+msgid "Temel alan"
+msgstr "Grundläggande area"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Area och omkrets"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Sammansatt figur, triangel"
+
+msgid "Alanı verilen kare"
+msgstr "Kvadrater och rektanglar"
+
+msgid "ve dikdörtgenler"
+msgstr "med given area"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Samma area, annan omkrets;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "kortaste omkrets, största area"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Hela figurer som L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "och rätvinklig triangel"
+
+msgid "DİKDÖRTGEN"
+msgstr "REKTANGEL"
+
+msgid "SERBEST"
+msgstr "FRI"
+
+msgid "DİK ÜÇGEN"
+msgstr "RÄTVINKLIG TRIANGEL"
+
+msgid "{} br²"
+msgstr "{} ae"
+
+msgid "Alanı {}"
+msgstr "Area {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "rita en rektangel"
+
+msgid "olan bir kare çiz"
+msgstr "rita en kvadrat"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Area {}, omkrets {} le:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "rita rektangeln"
+
+msgid "Alanı {} olan,"
+msgstr "Area {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "rektangel med KORTAST omkrets"
+
+msgid "Çevresi {} br olan,"
+msgstr "Omkrets {} le:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "rektangel med STÖRST area"
+
+msgid "olan tek parça şekil"
+msgstr "sammanhängande figur"
+
+msgid "Alanı {} olan"
+msgstr "Area {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "rita en rätvinklig triangel"
+
+msgid "örnek şekil"
+msgstr "exempelfigur"
+
+msgid "Alan {}, istenen {}"
+msgstr "Area {}, önskad {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Rita en rätvinklig triangel från hörn till hörn"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Rita figuren med enhetsrutor"
+
+msgid "{},5 br²"
+msgstr "{},5 ae"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Figuren är delad: {} delar"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Figuren är inte en rektangel"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} är ingen kvadrat, sidorna måste vara lika"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Omkrets {} le, önskad {} le"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Omkrets {} le; det finns kortare"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Area {}; det finns större"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "Det finns ett hål i figuren"

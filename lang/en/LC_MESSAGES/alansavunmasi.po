@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Bold font not found (the fonts-dejavu-core package must be installed)"
+
+msgid "1. OYUNCU"
+msgstr "PLAYER 1"
+
+msgid "2. OYUNCU"
+msgstr "PLAYER 2"
+
+msgid "Yeni görev!"
+msgstr "New task!"
+
+msgid "Önce şekil çiz!"
+msgstr "Draw a shape first!"
+
+msgid "Yanlış şekil!"
+msgstr "Wrong shape!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "CRITICAL HIT!"
+
+msgid "Kritik vuruş!"
+msgstr "Critical hit!"
+
+msgid "Süre bitti!"
+msgstr "Time's up!"
+
+msgid "Kale yıkıldı!"
+msgstr "The castle has fallen!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Player one wins!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Player two wins!"
+
+msgid "Çok çalışmalısın!"
+msgstr "You need to practise a lot!"
+
+msgid "TEBRİKLER!"
+msgstr "CONGRATULATIONS!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "You need more practice!"
+
+msgid "Alan Savunması"
+msgstr "Area Defence"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "A two-player game of area, perimeter and castle battle for touch boards"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Free software, released under the GNU GPL 3.0 or later"
+
+msgid "Sistem dili"
+msgstr "System language"
+
+msgid "KAPAT"
+msgstr "CLOSE"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "TASK {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "CRITICAL +10"
+
+msgid "Alan: {} br²"
+msgstr "Area: {} u²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Area: {} u²   Perimeter: {} u"
+
+msgid "   ({} parça!)"
+msgstr "   ({} pieces!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Live counter off: work out the area yourself"
+
+msgid "KİLİTLİ {} sn"
+msgstr "LOCKED {} s"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "TIME'S UP! Example solution:"
+
+msgid "GÖREV {}"
+msgstr "TASK {}"
+
+msgid "Görev kartını oku!"
+msgstr "Read the task card!"
+
+msgid "TEMİZLE"
+msgstr "CLEAR"
+
+msgid "ARAÇ (değiştir)"
+msgstr "TOOL (change)"
+
+msgid "ARAÇ"
+msgstr "TOOL"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "BUILD / FIRE!"
+
+msgid "KRİTİK −{}"
+msgstr "CRITICAL −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "ARE YOU SURE?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "{} KAZANDI!"
+msgstr "{} WINS!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Mode: {} ({})  ·  {} tasks"
+
+msgid "Kale canı: {} / 100"
+msgstr "Castle health: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Correct shapes: {}  (critical {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Wrong shapes: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "You didn't send any shape!"
+
+msgid "Hiç yanlış yok!"
+msgstr "No mistakes at all!"
+
+msgid "Tekrar çalış:"
+msgstr "Practise again:"
+
+msgid "TEKRAR OYNA"
+msgstr "PLAY AGAIN"
+
+msgid "ANA MENÜ"
+msgstr "MAIN MENU"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "LIVE COUNTER: ON"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "LIVE COUNTER: OFF"
+
+msgid "SES: AÇIK"
+msgstr "SOUND: ON"
+
+msgid "SES: KAPALI"
+msgstr "SOUND: OFF"
+
+msgid "HAKKINDA"
+msgstr "ABOUT"
+
+msgid "ÇIKIŞ"
+msgstr "QUIT"
+
+msgid "ALAN SAVUNMASI"
+msgstr "AREA DEFENCE"
+
+msgid "Kale İnşası"
+msgstr "Castle Building"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Draw the shape in the task on the grid and hit the rival castle with BUILD / FIRE!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Area = a × b      Perimeter = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Left half player 1 (blue), right half player 2 (orange). Drag your finger: sweep a rectangle or paint squares."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Correct shape 25 damage; shortest perimeter/largest area or under 3 s +10 CRITICAL. A wrong shape locks you for 1.5 s."
+
+msgid "Aferin!"
+msgstr "Well done!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Great!"
+
+msgid "Süpersin!"
+msgstr "You're super!"
+
+msgid "Çok güzel!"
+msgstr "Very nice!"
+
+msgid "Tebrikler!"
+msgstr "Congratulations!"
+
+msgid "AFERİN!"
+msgstr "WELL DONE!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "GREAT!"
+
+msgid "SÜPERSİN!"
+msgstr "YOU'RE SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "VERY NICE!"
+
+msgid "KOLAY"
+msgstr "EASY"
+
+msgid "ORTA"
+msgstr "MEDIUM"
+
+msgid "USTA"
+msgstr "MASTER"
+
+msgid "Temel alan"
+msgstr "Basic area"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Area and perimeter"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Compound shapes, right triangles"
+
+msgid "Alanı verilen kare"
+msgstr "Squares and rectangles"
+
+msgid "ve dikdörtgenler"
+msgstr "of a given area"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Same area, different perimeter;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "shortest perimeter, largest area"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "One-piece shapes like L and T,"
+
+msgid "ve köşeden dik üçgen"
+msgstr "right triangle from a corner"
+
+msgid "DİKDÖRTGEN"
+msgstr "RECTANGLE"
+
+msgid "SERBEST"
+msgstr "FREE"
+
+msgid "DİK ÜÇGEN"
+msgstr "RIGHT TRIANGLE"
+
+msgid "{} br²"
+msgstr "{} u²"
+
+msgid "Alanı {}"
+msgstr "Area {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "draw a rectangle"
+
+msgid "olan bir kare çiz"
+msgstr "draw a square"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Area {}, perimeter {} u:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "draw the rectangle"
+
+msgid "Alanı {} olan,"
+msgstr "Area {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "rectangle with SHORTEST perimeter"
+
+msgid "Çevresi {} br olan,"
+msgstr "Perimeter {} u:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "rectangle with LARGEST area"
+
+msgid "olan tek parça şekil"
+msgstr "one-piece shape"
+
+msgid "Alanı {} olan"
+msgstr "Area {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "draw a right triangle"
+
+msgid "örnek şekil"
+msgstr "example shape"
+
+msgid "Alan {}, istenen {}"
+msgstr "Area {}, wanted {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Draw a right triangle from corner to corner"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Draw the shape with unit squares"
+
+msgid "{},5 br²"
+msgstr "{}.5 u²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "The shape is broken: {} pieces"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "This shape is not a rectangle"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} is not a square, the sides must be equal"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Perimeter {} u, wanted {} u"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Perimeter {} u; there is a shorter one"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Area {}; there is a larger one"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "There is a gap inside the shape"

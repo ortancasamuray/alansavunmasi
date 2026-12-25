@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: oc\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Poliça grassa introbabla (cal lo paquet fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "JOGAIRE 1"
+
+msgid "2. OYUNCU"
+msgstr "JOGAIRE 2"
+
+msgid "Yeni görev!"
+msgstr "Mission novèla !"
+
+msgid "Önce şekil çiz!"
+msgstr "Dessenha d'en primièr una figura !"
+
+msgid "Yanlış şekil!"
+msgstr "Marrida figura !"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "CÒP CRITIC !"
+
+msgid "Kritik vuruş!"
+msgstr "Còp critic !"
+
+msgid "Süre bitti!"
+msgstr "Es acabat !"
+
+msgid "Kale yıkıldı!"
+msgstr "Lo castèl es tombat !"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Lo jogaire un a ganhat !"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Lo jogaire dos a ganhat !"
+
+msgid "Çok çalışmalısın!"
+msgstr "Te cal t'entrainar !"
+
+msgid "TEBRİKLER!"
+msgstr "FELICITACIONS !"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Te cal t'entrainar mai !"
+
+msgid "Alan Savunması"
+msgstr "Defensa de l'airal"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Jòc d'airals, de perimètres e de castèls a dos per tablèu tactil"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Logicial liure : GNU GPL 3.0 o ulteriora"
+
+msgid "Sistem dili"
+msgstr "Lenga del sistèma"
+
+msgid "KAPAT"
+msgstr "TAMPAR"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "MISSION {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "CRITIC +10"
+
+msgid "Alan: {} br²"
+msgstr "Airal : {} u²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Airal : {} u²   Perimètre : {} u"
+
+msgid "   ({} parça!)"
+msgstr "   ({} tròces !)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Comptador atudat : calcula l'airal tu meteis"
+
+msgid "KİLİTLİ {} sn"
+msgstr "BLOCAT {} s"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "TEMPS PASSAT ! Exemple de solucion :"
+
+msgid "GÖREV {}"
+msgstr "MISSION {}"
+
+msgid "Görev kartını oku!"
+msgstr "Legís la carta de mission !"
+
+msgid "TEMİZLE"
+msgstr "VOIDAR"
+
+msgid "ARAÇ (değiştir)"
+msgstr "AISINA (cambiar)"
+
+msgid "ARAÇ"
+msgstr "AISINA"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "BASTIR / FUÒC !"
+
+msgid "KRİTİK −{}"
+msgstr "CRITIC −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "SEGUR ?"
+
+msgid "MENÜ"
+msgstr "MENÚ"
+
+msgid "{} KAZANDI!"
+msgstr "{} A GANHAT !"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Mòde : {} ({})  ·  {} missions"
+
+msgid "Kale canı: {} / 100"
+msgstr "Vida del castèl : {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Bonas figuras : {}  (criticas {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Marridas figuras : {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "As pas mandat cap de figura !"
+
+msgid "Hiç yanlış yok!"
+msgstr "Pas cap d'error !"
+
+msgid "Tekrar çalış:"
+msgstr "De tornar veire :"
+
+msgid "TEKRAR OYNA"
+msgstr "TORNAR JOGAR"
+
+msgid "ANA MENÜ"
+msgstr "MENÚ PRINCIPAL"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "COMPTADOR : ÒC"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "COMPTADOR : NON"
+
+msgid "SES: AÇIK"
+msgstr "SON : ÒC"
+
+msgid "SES: KAPALI"
+msgstr "SON : NON"
+
+msgid "HAKKINDA"
+msgstr "A PREPAUS"
+
+msgid "ÇIKIŞ"
+msgstr "SORTIR"
+
+msgid "ALAN SAVUNMASI"
+msgstr "DEFENSA DE L'AIRAL"
+
+msgid "Kale İnşası"
+msgstr "Bastison del castèl"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Dessenha la figura demandada puèi BASTIR / FUÒC per tustar lo castèl adversari !"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Airal = a × b      Perimètre = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Esquèrra : jogaire 1 (blau), drecha : jogaire 2 (irange). Fai lisar lo det : traça un rectangle o pinta de carrèus."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Bona figura : 25 de damatge ; perimètre minimal/airal maximal o mens de 3 s : +10 CRITIC. Una error bloca 1,5 s."
+
+msgid "Aferin!"
+msgstr "Plan fach !"
+
+msgid "Bravo!"
+msgstr "Bravo !"
+
+msgid "Harika!"
+msgstr "Meravilhós !"
+
+msgid "Süpersin!"
+msgstr "Siás genial !"
+
+msgid "Çok güzel!"
+msgstr "Fòrça plan !"
+
+msgid "Tebrikler!"
+msgstr "Felicitacions !"
+
+msgid "AFERİN!"
+msgstr "PLAN FACH !"
+
+msgid "BRAVO!"
+msgstr "BRAVO !"
+
+msgid "HARİKA!"
+msgstr "MERAVILHÓS !"
+
+msgid "SÜPERSİN!"
+msgstr "SIÁS GENIAL !"
+
+msgid "ÇOK GÜZEL!"
+msgstr "FÒRÇA PLAN !"
+
+msgid "KOLAY"
+msgstr "AISIT"
+
+msgid "ORTA"
+msgstr "MEJAN"
+
+msgid "USTA"
+msgstr "EXPÈRT"
+
+msgid "Temel alan"
+msgstr "Airal de basa"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Airal e perimètre"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Figura compausada, triangle"
+
+msgid "Alanı verilen kare"
+msgstr "Carrats e rectangles"
+
+msgid "ve dikdörtgenler"
+msgstr "d'airal donat"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Meteis airal, autre perimètre ;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "perimètre minimal, airal maximal"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Figuras d'un sol tròç, L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "e triangle rectangle"
+
+msgid "DİKDÖRTGEN"
+msgstr "RECTANGLE"
+
+msgid "SERBEST"
+msgstr "LIURE"
+
+msgid "DİK ÜÇGEN"
+msgstr "TRIANGLE RECTANGLE"
+
+msgid "{} br²"
+msgstr "{} u²"
+
+msgid "Alanı {}"
+msgstr "Airal {} :"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "dessenha un rectangle"
+
+msgid "olan bir kare çiz"
+msgstr "dessenha un carrat"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Airal {}, perimètre {} u :"
+
+msgid "olan dikdörtgen çiz"
+msgstr "dessenha lo rectangle"
+
+msgid "Alanı {} olan,"
+msgstr "Airal {} :"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "rectangle de perimètre MINIMAL"
+
+msgid "Çevresi {} br olan,"
+msgstr "Perimètre {} u :"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "rectangle d'airal MAXIMAL"
+
+msgid "olan tek parça şekil"
+msgstr "figura d'un sol tròç"
+
+msgid "Alanı {} olan"
+msgstr "Airal {} :"
+
+msgid "bir dik üçgen çiz"
+msgstr "dessenha un triangle rectangle"
+
+msgid "örnek şekil"
+msgstr "figura d'exemple"
+
+msgid "Alan {}, istenen {}"
+msgstr "Airal {}, demandat {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Dessenha un triangle rectangle de canton a canton"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Dessenha la figura amb de carrèus unitat"
+
+msgid "{},5 br²"
+msgstr "{},5 u²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Figura copada : {} tròces"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Aquesta figura es pas un rectangle"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} es pas un carrat, los costats devon èsser egals"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Perimètre {} u, demandat {} u"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Perimètre {} u ; n'i a un mai cort"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Airal {} ; n'i a un mai grand"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "I a un trauc dins la figura"

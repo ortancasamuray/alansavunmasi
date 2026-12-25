@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: kn\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "ದಪ್ಪ ಅಕ್ಷರಶೈಲಿ ಸಿಗಲಿಲ್ಲ (fonts-dejavu-core ಪ್ಯಾಕೇಜ್ ಬೇಕು)"
+
+msgid "1. OYUNCU"
+msgstr "ಆಟಗಾರ 1"
+
+msgid "2. OYUNCU"
+msgstr "ಆಟಗಾರ 2"
+
+msgid "Yeni görev!"
+msgstr "ಹೊಸ ಕಾರ್ಯ!"
+
+msgid "Önce şekil çiz!"
+msgstr "ಮೊದಲು ಆಕೃತಿ ಬಿಡಿಸಿ!"
+
+msgid "Yanlış şekil!"
+msgstr "ತಪ್ಪು ಆಕೃತಿ!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "ನಿರ್ಣಾಯಕ ಹೊಡೆತ!"
+
+msgid "Kritik vuruş!"
+msgstr "ನಿರ್ಣಾಯಕ ಹೊಡೆತ!"
+
+msgid "Süre bitti!"
+msgstr "ಸಮಯ ಮುಗಿಯಿತು!"
+
+msgid "Kale yıkıldı!"
+msgstr "ಕೋಟೆ ಉರುಳಿತು!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "ಮೊದಲ ಆಟಗಾರ ಗೆದ್ದರು!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "ಎರಡನೇ ಆಟಗಾರ ಗೆದ್ದರು!"
+
+msgid "Çok çalışmalısın!"
+msgstr "ಅಭ್ಯಾಸ ಮಾಡಬೇಕು!"
+
+msgid "TEBRİKLER!"
+msgstr "ಅಭಿನಂದನೆಗಳು!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "ಇನ್ನೂ ಹೆಚ್ಚು ಅಭ್ಯಾಸ ಮಾಡಬೇಕು!"
+
+msgid "Alan Savunması"
+msgstr "ವಿಸ್ತೀರ್ಣ ರಕ್ಷಣೆ"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "ಆವೃತ್ತಿ {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "ಟಚ್ ಬೋರ್ಡ್‌ಗಾಗಿ ಇಬ್ಬರ ವಿಸ್ತೀರ್ಣ, ಸುತ್ತಳತೆ ಮತ್ತು ಕೋಟೆಯ ಆಟ"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "ಮುಕ್ತ ತಂತ್ರಾಂಶ: GNU GPL 3.0 ಅಥವಾ ನಂತರದ್ದು"
+
+msgid "Sistem dili"
+msgstr "ವ್ಯವಸ್ಥೆಯ ಭಾಷೆ"
+
+msgid "KAPAT"
+msgstr "ಮುಚ್ಚಿ"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "ಕಾರ್ಯ {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "ನಿರ್ಣಾಯಕ +10"
+
+msgid "Alan: {} br²"
+msgstr "ವಿಸ್ತೀರ್ಣ: {} ಮಾನ²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "ವಿಸ್ತೀರ್ಣ: {} ಮಾನ²   ಸುತ್ತಳತೆ: {} ಮಾನ"
+
+msgid "   ({} parça!)"
+msgstr "   ({} ತುಂಡು!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "ಎಣಿಕೆ ಆಫ್: ವಿಸ್ತೀರ್ಣ ನೀವೇ ಲೆಕ್ಕಹಾಕಿ"
+
+msgid "KİLİTLİ {} sn"
+msgstr "ಬೀಗ {} ಸೆ."
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "ಸಮಯ ಮುಗಿಯಿತು! ಮಾದರಿ ಪರಿಹಾರ:"
+
+msgid "GÖREV {}"
+msgstr "ಕಾರ್ಯ {}"
+
+msgid "Görev kartını oku!"
+msgstr "ಕಾರ್ಯದ ಕಾರ್ಡ್ ಓದಿ!"
+
+msgid "TEMİZLE"
+msgstr "ಖಾಲಿ ಮಾಡಿ"
+
+msgid "ARAÇ (değiştir)"
+msgstr "ಸಾಧನ (ಬದಲಿಸಿ)"
+
+msgid "ARAÇ"
+msgstr "ಸಾಧನ"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "ಕಟ್ಟಿ / ಹಾರಿಸಿ!"
+
+msgid "KRİTİK −{}"
+msgstr "ನಿರ್ಣಾಯಕ −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "ಖಚಿತವೇ?"
+
+msgid "MENÜ"
+msgstr "ಮೆನು"
+
+msgid "{} KAZANDI!"
+msgstr "{} ಗೆದ್ದರು!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "ವಿಧಾನ: {} ({})  ·  {} ಕಾರ್ಯ"
+
+msgid "Kale canı: {} / 100"
+msgstr "ಕೋಟೆಯ ಬಲ: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "ಸರಿ ಆಕೃತಿ: {}  (ನಿರ್ಣಾಯಕ {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "ತಪ್ಪು ಆಕೃತಿ: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "ನೀವು ಆಕೃತಿ ಕಳುಹಿಸಲೇ ಇಲ್ಲ!"
+
+msgid "Hiç yanlış yok!"
+msgstr "ಒಂದೂ ತಪ್ಪಿಲ್ಲ!"
+
+msgid "Tekrar çalış:"
+msgstr "ಮತ್ತೆ ಅಭ್ಯಾಸ ಮಾಡಿ:"
+
+msgid "TEKRAR OYNA"
+msgstr "ಮತ್ತೆ ಆಡಿ"
+
+msgid "ANA MENÜ"
+msgstr "ಮುಖ್ಯ ಮೆನು"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "ಎಣಿಕೆ: ಆನ್"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "ಎಣಿಕೆ: ಆಫ್"
+
+msgid "SES: AÇIK"
+msgstr "ಧ್ವನಿ: ಆನ್"
+
+msgid "SES: KAPALI"
+msgstr "ಧ್ವನಿ: ಆಫ್"
+
+msgid "HAKKINDA"
+msgstr "ಪರಿಚಯ"
+
+msgid "ÇIKIŞ"
+msgstr "ನಿರ್ಗಮಿಸಿ"
+
+msgid "ALAN SAVUNMASI"
+msgstr "ವಿಸ್ತೀರ್ಣ ರಕ್ಷಣೆ"
+
+msgid "Kale İnşası"
+msgstr "ಕೋಟೆ ನಿರ್ಮಾಣ"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "ಕಾರ್ಯದ ಆಕೃತಿಯನ್ನು ಚೌಕಳಿಯಲ್ಲಿ ಬಿಡಿಸಿ, ಕಟ್ಟಿ / ಹಾರಿಸಿ ಮೂಲಕ ಎದುರಾಳಿ ಕೋಟೆಗೆ ಹೊಡೆಯಿರಿ!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "ವಿಸ್ತೀರ್ಣ = a × b      ಸುತ್ತಳತೆ = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "ಎಡ ಆಟಗಾರ 1 (ನೀಲಿ), ಬಲ ಆಟಗಾರ 2 (ಕಿತ್ತಳೆ). ಬೆರಳು ಎಳೆಯಿರಿ: ಆಯತ ಬಿಡಿಸಿ ಅಥವಾ ಚೌಕಗಳಿಗೆ ಬಣ್ಣ ಹಚ್ಚಿ."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "ಸರಿ ಆಕೃತಿ 25 ಹಾನಿ; ಕನಿಷ್ಠ ಸುತ್ತಳತೆ/ಗರಿಷ್ಠ ವಿಸ್ತೀರ್ಣ ಅಥವಾ 3 ಸೆ. ಒಳಗೆ +10 ನಿರ್ಣಾಯಕ. ತಪ್ಪಿಗೆ 1.5 ಸೆ. ಬೀಗ."
+
+msgid "Aferin!"
+msgstr "ಶಭಾಷ್!"
+
+msgid "Bravo!"
+msgstr "ಭಲೇ!"
+
+msgid "Harika!"
+msgstr "ಅದ್ಭುತ!"
+
+msgid "Süpersin!"
+msgstr "ನೀವು ಸೂಪರ್!"
+
+msgid "Çok güzel!"
+msgstr "ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ!"
+
+msgid "Tebrikler!"
+msgstr "ಅಭಿನಂದನೆಗಳು!"
+
+msgid "AFERİN!"
+msgstr "ಶಭಾಷ್!"
+
+msgid "BRAVO!"
+msgstr "ಭಲೇ!"
+
+msgid "HARİKA!"
+msgstr "ಅದ್ಭುತ!"
+
+msgid "SÜPERSİN!"
+msgstr "ನೀವು ಸೂಪರ್!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ!"
+
+msgid "KOLAY"
+msgstr "ಸುಲಭ"
+
+msgid "ORTA"
+msgstr "ಮಧ್ಯಮ"
+
+msgid "USTA"
+msgstr "ನಿಪುಣ"
+
+msgid "Temel alan"
+msgstr "ಮೂಲ ವಿಸ್ತೀರ್ಣ"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "ವಿಸ್ತೀರ್ಣ ಮತ್ತು ಸುತ್ತಳತೆ"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "ಸಂಯುಕ್ತ ಆಕೃತಿ, ಲಂಬಕೋನ ತ್ರಿಭುಜ"
+
+msgid "Alanı verilen kare"
+msgstr "ಕೊಟ್ಟ ವಿಸ್ತೀರ್ಣದ ಚೌಕ"
+
+msgid "ve dikdörtgenler"
+msgstr "ಮತ್ತು ಆಯತಗಳು"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "ಅದೇ ವಿಸ್ತೀರ್ಣ, ಬೇರೆ ಸುತ್ತಳತೆ;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "ಕನಿಷ್ಠ ಸುತ್ತಳತೆ, ಗರಿಷ್ಠ ವಿಸ್ತೀರ್ಣ"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "L, T ನಂತಹ ಒಂದೇ ತುಂಡಿನ ಆಕೃತಿ"
+
+msgid "ve köşeden dik üçgen"
+msgstr "ಮತ್ತು ಲಂಬಕೋನ ತ್ರಿಭುಜ"
+
+msgid "DİKDÖRTGEN"
+msgstr "ಆಯತ"
+
+msgid "SERBEST"
+msgstr "ಮುಕ್ತ"
+
+msgid "DİK ÜÇGEN"
+msgstr "ಲಂಬಕೋನ ತ್ರಿಭುಜ"
+
+msgid "{} br²"
+msgstr "{} ಮಾನ²"
+
+msgid "Alanı {}"
+msgstr "ವಿಸ್ತೀರ್ಣ {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "ಒಂದು ಆಯತ ಬಿಡಿಸಿ"
+
+msgid "olan bir kare çiz"
+msgstr "ಒಂದು ಚೌಕ ಬಿಡಿಸಿ"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "ವಿಸ್ತೀರ್ಣ {}, ಸುತ್ತಳತೆ {} ಮಾನ:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "ಆಯತ ಬಿಡಿಸಿ"
+
+msgid "Alanı {} olan,"
+msgstr "ವಿಸ್ತೀರ್ಣ {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "ಕನಿಷ್ಠ ಸುತ್ತಳತೆಯ ಆಯತ"
+
+msgid "Çevresi {} br olan,"
+msgstr "ಸುತ್ತಳತೆ {} ಮಾನ:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "ಗರಿಷ್ಠ ವಿಸ್ತೀರ್ಣದ ಆಯತ"
+
+msgid "olan tek parça şekil"
+msgstr "ಒಂದೇ ತುಂಡಿನ ಆಕೃತಿ"
+
+msgid "Alanı {} olan"
+msgstr "ವಿಸ್ತೀರ್ಣ {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "ಲಂಬಕೋನ ತ್ರಿಭುಜ ಬಿಡಿಸಿ"
+
+msgid "örnek şekil"
+msgstr "ಮಾದರಿ ಆಕೃತಿ"
+
+msgid "Alan {}, istenen {}"
+msgstr "ವಿಸ್ತೀರ್ಣ {}, ಬೇಕಿದ್ದು {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "ಮೂಲೆಯಿಂದ ಮೂಲೆಗೆ ಲಂಬಕೋನ ತ್ರಿಭುಜ ಬಿಡಿಸಿ"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "ಏಕಮಾನ ಚೌಕಗಳಿಂದ ಆಕೃತಿ ಬಿಡಿಸಿ"
+
+msgid "{},5 br²"
+msgstr "{}.5 ಮಾನ²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "ಆಕೃತಿ ತುಂಡಾಗಿದೆ: {} ಭಾಗ"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "ಈ ಆಕೃತಿ ಆಯತವಲ್ಲ"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} ಚೌಕವಲ್ಲ, ಬಾಹುಗಳು ಸಮವಾಗಿರಬೇಕು"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "ಸುತ್ತಳತೆ {} ಮಾನ, ಬೇಕಿದ್ದು {} ಮಾನ"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "ಸುತ್ತಳತೆ {} ಮಾನ; ಇನ್ನೂ ಕಡಿಮೆ ಇದೆ"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "ವಿಸ್ತೀರ್ಣ {}; ಇನ್ನೂ ದೊಡ್ಡದಿದೆ"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "ಆಕೃತಿಯೊಳಗೆ ಖಾಲಿ ಜಾಗವಿದೆ"

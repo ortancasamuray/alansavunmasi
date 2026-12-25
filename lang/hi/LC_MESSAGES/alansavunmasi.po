@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "मोटा फ़ॉन्ट नहीं मिला (fonts-dejavu-core पैकेज चाहिए)"
+
+msgid "1. OYUNCU"
+msgstr "खिलाड़ी 1"
+
+msgid "2. OYUNCU"
+msgstr "खिलाड़ी 2"
+
+msgid "Yeni görev!"
+msgstr "नया काम!"
+
+msgid "Önce şekil çiz!"
+msgstr "पहले आकृति बनाएँ!"
+
+msgid "Yanlış şekil!"
+msgstr "ग़लत आकृति!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "ज़बरदस्त वार!"
+
+msgid "Kritik vuruş!"
+msgstr "ज़बरदस्त वार!"
+
+msgid "Süre bitti!"
+msgstr "समय पूरा हुआ!"
+
+msgid "Kale yıkıldı!"
+msgstr "क़िला गिर गया!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "पहला खिलाड़ी जीता!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "दूसरा खिलाड़ी जीता!"
+
+msgid "Çok çalışmalısın!"
+msgstr "आपको अभ्यास करना होगा!"
+
+msgid "TEBRİKLER!"
+msgstr "बधाई हो!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "आपको और अभ्यास करना होगा!"
+
+msgid "Alan Savunması"
+msgstr "क्षेत्रफल रक्षा"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "संस्करण {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "टच बोर्ड के लिए दो खिलाड़ियों का क्षेत्रफल, परिमाप और क़िले का खेल"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "मुक्त सॉफ़्टवेयर: GNU GPL 3.0 या बाद का"
+
+msgid "Sistem dili"
+msgstr "सिस्टम की भाषा"
+
+msgid "KAPAT"
+msgstr "बंद करें"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "काम {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "ज़बरदस्त +10"
+
+msgid "Alan: {} br²"
+msgstr "क्षेत्रफल: {} इकाई²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "क्षेत्रफल: {} इकाई²   परिमाप: {} इकाई"
+
+msgid "   ({} parça!)"
+msgstr "   ({} टुकड़े!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "गणक बंद: क्षेत्रफल स्वयं निकालें"
+
+msgid "KİLİTLİ {} sn"
+msgstr "बंद {} से॰"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "समय समाप्त! नमूना हल:"
+
+msgid "GÖREV {}"
+msgstr "काम {}"
+
+msgid "Görev kartını oku!"
+msgstr "काम का कार्ड पढ़ें!"
+
+msgid "TEMİZLE"
+msgstr "ख़ाली करें"
+
+msgid "ARAÇ (değiştir)"
+msgstr "औज़ार (बदलें)"
+
+msgid "ARAÇ"
+msgstr "औज़ार"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "बनाएँ / दागें!"
+
+msgid "KRİTİK −{}"
+msgstr "ज़बरदस्त −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "पक्का?"
+
+msgid "MENÜ"
+msgstr "मेनू"
+
+msgid "{} KAZANDI!"
+msgstr "{} की जीत!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "मोड: {} ({})  ·  {} काम"
+
+msgid "Kale canı: {} / 100"
+msgstr "क़िले की ताक़त: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "सही आकृतियाँ: {}  (ज़बरदस्त {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "ग़लत आकृतियाँ: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "आपने कोई आकृति नहीं भेजी!"
+
+msgid "Hiç yanlış yok!"
+msgstr "एक भी ग़लती नहीं!"
+
+msgid "Tekrar çalış:"
+msgstr "फिर अभ्यास करें:"
+
+msgid "TEKRAR OYNA"
+msgstr "फिर खेलें"
+
+msgid "ANA MENÜ"
+msgstr "मुख्य मेनू"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "गणक: चालू"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "गणक: बंद"
+
+msgid "SES: AÇIK"
+msgstr "आवाज़: चालू"
+
+msgid "SES: KAPALI"
+msgstr "आवाज़: बंद"
+
+msgid "HAKKINDA"
+msgstr "परिचय"
+
+msgid "ÇIKIŞ"
+msgstr "बाहर"
+
+msgid "ALAN SAVUNMASI"
+msgstr "क्षेत्रफल रक्षा"
+
+msgid "Kale İnşası"
+msgstr "क़िला निर्माण"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "काम की आकृति ग्रिड पर बनाएँ और बनाएँ / दागें से विरोधी के क़िले पर वार करें!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "क्षेत्रफल = a × b      परिमाप = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "बायाँ खिलाड़ी 1 (नीला), दायाँ खिलाड़ी 2 (नारंगी)। उँगली खींचें: आयत बनाएँ या ख़ाने भरें।"
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "सही आकृति 25 क्षति; सबसे कम परिमाप/सबसे बड़ा क्षेत्रफल या 3 से॰ से कम पर +10 ज़बरदस्त। ग़लत पर 1.5 से॰ रोक।"
+
+msgid "Aferin!"
+msgstr "शाबाश!"
+
+msgid "Bravo!"
+msgstr "वाह!"
+
+msgid "Harika!"
+msgstr "कमाल!"
+
+msgid "Süpersin!"
+msgstr "आप ज़बरदस्त हैं!"
+
+msgid "Çok güzel!"
+msgstr "बहुत बढ़िया!"
+
+msgid "Tebrikler!"
+msgstr "बधाई हो!"
+
+msgid "AFERİN!"
+msgstr "शाबाश!"
+
+msgid "BRAVO!"
+msgstr "वाह!"
+
+msgid "HARİKA!"
+msgstr "कमाल!"
+
+msgid "SÜPERSİN!"
+msgstr "आप ज़बरदस्त हैं!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "बहुत बढ़िया!"
+
+msgid "KOLAY"
+msgstr "आसान"
+
+msgid "ORTA"
+msgstr "मध्यम"
+
+msgid "USTA"
+msgstr "उस्ताद"
+
+msgid "Temel alan"
+msgstr "मूल क्षेत्रफल"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "क्षेत्रफल और परिमाप"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "संयुक्त आकृति, समकोण त्रिभुज"
+
+msgid "Alanı verilen kare"
+msgstr "दिए क्षेत्रफल के वर्ग"
+
+msgid "ve dikdörtgenler"
+msgstr "और आयत"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "वही क्षेत्रफल, अलग परिमाप;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "सबसे कम परिमाप, सबसे बड़ा क्षेत्रफल"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "L, T जैसी जुड़ी आकृतियाँ"
+
+msgid "ve köşeden dik üçgen"
+msgstr "और समकोण त्रिभुज"
+
+msgid "DİKDÖRTGEN"
+msgstr "आयत"
+
+msgid "SERBEST"
+msgstr "मुक्त"
+
+msgid "DİK ÜÇGEN"
+msgstr "समकोण त्रिभुज"
+
+msgid "{} br²"
+msgstr "{} इकाई²"
+
+msgid "Alanı {}"
+msgstr "क्षेत्रफल {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "एक आयत बनाएँ"
+
+msgid "olan bir kare çiz"
+msgstr "एक वर्ग बनाएँ"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "क्षेत्रफल {}, परिमाप {} इकाई:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "आयत बनाएँ"
+
+msgid "Alanı {} olan,"
+msgstr "क्षेत्रफल {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "सबसे कम परिमाप वाला आयत"
+
+msgid "Çevresi {} br olan,"
+msgstr "परिमाप {} इकाई:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "सबसे बड़े क्षेत्रफल वाला आयत"
+
+msgid "olan tek parça şekil"
+msgstr "एक टुकड़े की आकृति"
+
+msgid "Alanı {} olan"
+msgstr "क्षेत्रफल {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "एक समकोण त्रिभुज बनाएँ"
+
+msgid "örnek şekil"
+msgstr "नमूना आकृति"
+
+msgid "Alan {}, istenen {}"
+msgstr "क्षेत्रफल {}, चाहिए {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "कोने से कोने तक समकोण त्रिभुज बनाएँ"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "इकाई वर्गों से आकृति बनाएँ"
+
+msgid "{},5 br²"
+msgstr "{}.5 इकाई²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "आकृति टूटी है: {} टुकड़े"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "यह आकृति आयत नहीं है"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} वर्ग नहीं है, भुजाएँ बराबर हों"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "परिमाप {} इकाई, चाहिए {} इकाई"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "परिमाप {} इकाई; इससे कम भी है"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "क्षेत्रफल {}; इससे बड़ा भी है"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "आकृति के भीतर ख़ाली जगह है"

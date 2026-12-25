@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: gl\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Non se atopou a letra grosa (cómpre o paquete fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "XOGADOR 1"
+
+msgid "2. OYUNCU"
+msgstr "XOGADOR 2"
+
+msgid "Yeni görev!"
+msgstr "Nova misión!"
+
+msgid "Önce şekil çiz!"
+msgstr "Debuxa antes unha figura!"
+
+msgid "Yanlış şekil!"
+msgstr "Figura incorrecta!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "GOLPE CRÍTICO!"
+
+msgid "Kritik vuruş!"
+msgstr "Golpe crítico!"
+
+msgid "Süre bitti!"
+msgstr "Fin do tempo!"
+
+msgid "Kale yıkıldı!"
+msgstr "Caeu o castelo!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Gaña o xogador un!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Gaña o xogador dous!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Tes que practicar máis!"
+
+msgid "TEBRİKLER!"
+msgstr "PARABÉNS!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Tes que practicar moito máis!"
+
+msgid "Alan Savunması"
+msgstr "Defensa da área"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Versión {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Xogo de áreas, perímetros e castelos para dous en encerado táctil"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "É software libre: GNU GPL 3.0 ou posterior"
+
+msgid "Sistem dili"
+msgstr "Idioma do sistema"
+
+msgid "KAPAT"
+msgstr "PECHAR"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "MISIÓN {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "CRÍTICO +10"
+
+msgid "Alan: {} br²"
+msgstr "Área: {} u²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Área: {} u²   Perímetro: {} u"
+
+msgid "   ({} parça!)"
+msgstr "   ({} pezas!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Contador apagado: calcula ti a área"
+
+msgid "KİLİTLİ {} sn"
+msgstr "BLOQUEADO {} s"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "ACABOU O TEMPO! Solución de exemplo:"
+
+msgid "GÖREV {}"
+msgstr "MISIÓN {}"
+
+msgid "Görev kartını oku!"
+msgstr "Le a tarxeta da misión!"
+
+msgid "TEMİZLE"
+msgstr "BALEIRAR"
+
+msgid "ARAÇ (değiştir)"
+msgstr "FERRAMENTA (cambiar)"
+
+msgid "ARAÇ"
+msgstr "FERRAMENTA"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "CONSTRUÍR / LUME!"
+
+msgid "KRİTİK −{}"
+msgstr "CRÍTICO −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "SEGURO?"
+
+msgid "MENÜ"
+msgstr "MENÚ"
+
+msgid "{} KAZANDI!"
+msgstr "GAÑA {}!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Modo: {} ({})  ·  {} misións"
+
+msgid "Kale canı: {} / 100"
+msgstr "Vida do castelo: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Figuras correctas: {}  (críticas {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Figuras incorrectas: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Non enviaches ningunha figura!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Nin un só fallo!"
+
+msgid "Tekrar çalış:"
+msgstr "Repasa:"
+
+msgid "TEKRAR OYNA"
+msgstr "XOGAR OUTRA VEZ"
+
+msgid "ANA MENÜ"
+msgstr "MENÚ PRINCIPAL"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "CONTADOR: SI"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "CONTADOR: NON"
+
+msgid "SES: AÇIK"
+msgstr "SON: SI"
+
+msgid "SES: KAPALI"
+msgstr "SON: NON"
+
+msgid "HAKKINDA"
+msgstr "SOBRE"
+
+msgid "ÇIKIŞ"
+msgstr "SAÍR"
+
+msgid "ALAN SAVUNMASI"
+msgstr "DEFENSA DA ÁREA"
+
+msgid "Kale İnşası"
+msgstr "Construción do castelo"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Debuxa a figura pedida e, con CONSTRUÍR / LUME, golpea o castelo rival!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Área = a × b      Perímetro = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Esquerda: xogador 1 (azul), dereita: xogador 2 (laranxa). Arrastra o dedo: traza un rectángulo ou pinta cadros."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Figura correcta: 25 de dano; menor perímetro/maior área ou menos de 3 s: +10 CRÍTICO. Unha figura incorrecta bloquea 1,5 s."
+
+msgid "Aferin!"
+msgstr "Ben feito!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Xenial!"
+
+msgid "Süpersin!"
+msgstr "Es incrible!"
+
+msgid "Çok güzel!"
+msgstr "Moi ben!"
+
+msgid "Tebrikler!"
+msgstr "Parabéns!"
+
+msgid "AFERİN!"
+msgstr "BEN FEITO!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "XENIAL!"
+
+msgid "SÜPERSİN!"
+msgstr "ES INCRIBLE!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MOI BEN!"
+
+msgid "KOLAY"
+msgstr "FÁCIL"
+
+msgid "ORTA"
+msgstr "MEDIO"
+
+msgid "USTA"
+msgstr "EXPERTO"
+
+msgid "Temel alan"
+msgstr "Área básica"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Área e perímetro"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Figura composta, triángulo"
+
+msgid "Alanı verilen kare"
+msgstr "Cadrados e rectángulos"
+
+msgid "ve dikdörtgenler"
+msgstr "de área dada"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Mesma área, outro perímetro;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "menor perímetro, maior área"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Figuras dunha peza como L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "e triángulo rectángulo"
+
+msgid "DİKDÖRTGEN"
+msgstr "RECTÁNGULO"
+
+msgid "SERBEST"
+msgstr "LIBRE"
+
+msgid "DİK ÜÇGEN"
+msgstr "TRIÁNGULO RECTÁNGULO"
+
+msgid "{} br²"
+msgstr "{} u²"
+
+msgid "Alanı {}"
+msgstr "Área {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "debuxa un rectángulo"
+
+msgid "olan bir kare çiz"
+msgstr "debuxa un cadrado"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Área {}, perímetro {} u:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "debuxa o rectángulo"
+
+msgid "Alanı {} olan,"
+msgstr "Área {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "rectángulo de MENOR perímetro"
+
+msgid "Çevresi {} br olan,"
+msgstr "Perímetro {} u:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "rectángulo de MAIOR área"
+
+msgid "olan tek parça şekil"
+msgstr "figura dunha soa peza"
+
+msgid "Alanı {} olan"
+msgstr "Área {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "debuxa un triángulo rectángulo"
+
+msgid "örnek şekil"
+msgstr "figura de exemplo"
+
+msgid "Alan {}, istenen {}"
+msgstr "Área {}, pídese {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Debuxa un triángulo rectángulo de esquina a esquina"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Debuxa a figura con cadros unidade"
+
+msgid "{},5 br²"
+msgstr "{},5 u²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Figura rota: {} pezas"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Esta figura non é un rectángulo"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} non é un cadrado, os lados deben ser iguais"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Perímetro {} u, pídese {} u"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Perímetro {} u; hai un menor"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Área {}; hai unha maior"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "Hai un oco dentro da figura"

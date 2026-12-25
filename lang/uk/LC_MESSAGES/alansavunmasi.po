@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Жирний шрифт не знайдено (потрібен пакет fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "ГРАВЕЦЬ 1"
+
+msgid "2. OYUNCU"
+msgstr "ГРАВЕЦЬ 2"
+
+msgid "Yeni görev!"
+msgstr "Нове завдання!"
+
+msgid "Önce şekil çiz!"
+msgstr "Спершу намалюй фігуру!"
+
+msgid "Yanlış şekil!"
+msgstr "Неправильна фігура!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "КРИТИЧНИЙ УДАР!"
+
+msgid "Kritik vuruş!"
+msgstr "Критичний удар!"
+
+msgid "Süre bitti!"
+msgstr "Час вийшов!"
+
+msgid "Kale yıkıldı!"
+msgstr "Фортеця впала!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Переміг перший гравець!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Переміг другий гравець!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Треба більше вправлятися!"
+
+msgid "TEBRİKLER!"
+msgstr "ВІТАЄМО!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Треба вправлятися ще більше!"
+
+msgid "Alan Savunması"
+msgstr "Оборона площі"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Версія {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Гра про площу, периметр і фортеці на двох для сенсорної дошки"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Вільна програма: GNU GPL 3.0 або новіша"
+
+msgid "Sistem dili"
+msgstr "Мова системи"
+
+msgid "KAPAT"
+msgstr "ЗАКРИТИ"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "ЗАВДАННЯ {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "КРИТ +10"
+
+msgid "Alan: {} br²"
+msgstr "Площа: {} од²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Площа: {} од²   Периметр: {} од"
+
+msgid "   ({} parça!)"
+msgstr "   (частин: {}!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Лічильник вимкнено: обчисли площу самостійно"
+
+msgid "KİLİTLİ {} sn"
+msgstr "ЗАКРИТО {} с"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "ЧАС ВИЙШОВ! Приклад розв'язку:"
+
+msgid "GÖREV {}"
+msgstr "ЗАВДАННЯ {}"
+
+msgid "Görev kartını oku!"
+msgstr "Прочитай картку завдання!"
+
+msgid "TEMİZLE"
+msgstr "ОЧИСТИТИ"
+
+msgid "ARAÇ (değiştir)"
+msgstr "ІНСТРУМЕНТ (змінити)"
+
+msgid "ARAÇ"
+msgstr "ІНСТРУМЕНТ"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "БУДУЙ / ВОГОНЬ!"
+
+msgid "KRİTİK −{}"
+msgstr "КРИТ −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "ВПЕВНЕНІ?"
+
+msgid "MENÜ"
+msgstr "МЕНЮ"
+
+msgid "{} KAZANDI!"
+msgstr "{} ПЕРЕМАГАЄ!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Режим: {} ({})  ·  завдань: {}"
+
+msgid "Kale canı: {} / 100"
+msgstr "Міцність фортеці: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Правильні фігури: {}  (критичних {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Неправильні фігури: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Жодної фігури не надіслано!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Жодної помилки!"
+
+msgid "Tekrar çalış:"
+msgstr "Повтори:"
+
+msgid "TEKRAR OYNA"
+msgstr "ГРАТИ ЗНОВУ"
+
+msgid "ANA MENÜ"
+msgstr "ГОЛОВНЕ МЕНЮ"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "ЛІЧИЛЬНИК: УВІМК"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "ЛІЧИЛЬНИК: ВИМК"
+
+msgid "SES: AÇIK"
+msgstr "ЗВУК: УВІМК"
+
+msgid "SES: KAPALI"
+msgstr "ЗВУК: ВИМК"
+
+msgid "HAKKINDA"
+msgstr "ПРО ПРОГРАМУ"
+
+msgid "ÇIKIŞ"
+msgstr "ВИХІД"
+
+msgid "ALAN SAVUNMASI"
+msgstr "ОБОРОНА ПЛОЩІ"
+
+msgid "Kale İnşası"
+msgstr "Будуємо фортецю"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Намалюй потрібну фігуру й кнопкою БУДУЙ / ВОГОНЬ удар по фортеці суперника!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Площа = a × b      Периметр = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Ліворуч гравець 1 (синій), праворуч гравець 2 (помаранчевий). Веди пальцем: розтягни прямокутник або зафарбуй клітинки."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Правильна фігура — 25 шкоди; найменший периметр/найбільша площа або швидше 3 с — +10 КРИТ. Помилка закриває на 1,5 с."
+
+msgid "Aferin!"
+msgstr "Молодець!"
+
+msgid "Bravo!"
+msgstr "Браво!"
+
+msgid "Harika!"
+msgstr "Чудово!"
+
+msgid "Süpersin!"
+msgstr "Ти супер!"
+
+msgid "Çok güzel!"
+msgstr "Дуже добре!"
+
+msgid "Tebrikler!"
+msgstr "Вітаємо!"
+
+msgid "AFERİN!"
+msgstr "МОЛОДЕЦЬ!"
+
+msgid "BRAVO!"
+msgstr "БРАВО!"
+
+msgid "HARİKA!"
+msgstr "ЧУДОВО!"
+
+msgid "SÜPERSİN!"
+msgstr "ТИ СУПЕР!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "ДУЖЕ ДОБРЕ!"
+
+msgid "KOLAY"
+msgstr "ЛЕГКО"
+
+msgid "ORTA"
+msgstr "СЕРЕДНЬО"
+
+msgid "USTA"
+msgstr "МАЙСТЕР"
+
+msgid "Temel alan"
+msgstr "Проста площа"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Площа й периметр"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Складена фігура, трикутник"
+
+msgid "Alanı verilen kare"
+msgstr "Квадрати й прямокутники"
+
+msgid "ve dikdörtgenler"
+msgstr "заданої площі"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Та сама площа, інший периметр;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "найменший периметр, найбільша площа"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Суцільні фігури на зразок L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "і прямокутний трикутник"
+
+msgid "DİKDÖRTGEN"
+msgstr "ПРЯМОКУТНИК"
+
+msgid "SERBEST"
+msgstr "ВІЛЬНО"
+
+msgid "DİK ÜÇGEN"
+msgstr "ПРЯМОКУТ. ТРИКУТНИК"
+
+msgid "{} br²"
+msgstr "{} од²"
+
+msgid "Alanı {}"
+msgstr "Площа {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "намалюй прямокутник"
+
+msgid "olan bir kare çiz"
+msgstr "намалюй квадрат"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Площа {}, периметр {} од:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "намалюй прямокутник"
+
+msgid "Alanı {} olan,"
+msgstr "Площа {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "НАЙМЕНШИЙ периметр"
+
+msgid "Çevresi {} br olan,"
+msgstr "Периметр {} од:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "НАЙБІЛЬША площа"
+
+msgid "olan tek parça şekil"
+msgstr "суцільна фігура"
+
+msgid "Alanı {} olan"
+msgstr "Площа {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "намалюй прямокутний трикутник"
+
+msgid "örnek şekil"
+msgstr "приклад фігури"
+
+msgid "Alan {}, istenen {}"
+msgstr "Площа {}, потрібно {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Намалюй прямокутний трикутник від кута до кута"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Намалюй фігуру одиничними клітинками"
+
+msgid "{},5 br²"
+msgstr "{},5 од²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Фігура розпалася, частин: {}"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Це не прямокутник"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} — не квадрат, сторони мають бути рівні"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Периметр {} од, потрібно {} од"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Периметр {} од; можна менше"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Площа {}; можна більше"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "Усередині фігури є діра"

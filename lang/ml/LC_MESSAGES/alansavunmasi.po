@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ml\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "കട്ടിയുള്ള ഫോണ്ട് കണ്ടെത്തിയില്ല (fonts-dejavu-core പാക്കേജ് വേണം)"
+
+msgid "1. OYUNCU"
+msgstr "കളിക്കാരൻ 1"
+
+msgid "2. OYUNCU"
+msgstr "കളിക്കാരൻ 2"
+
+msgid "Yeni görev!"
+msgstr "പുതിയ ദൗത്യം!"
+
+msgid "Önce şekil çiz!"
+msgstr "ആദ്യം രൂപം വരയ്ക്കൂ!"
+
+msgid "Yanlış şekil!"
+msgstr "തെറ്റായ രൂപം!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "നിർണായക പ്രഹരം!"
+
+msgid "Kritik vuruş!"
+msgstr "നിർണായക പ്രഹരം!"
+
+msgid "Süre bitti!"
+msgstr "സമയം തീർന്നു!"
+
+msgid "Kale yıkıldı!"
+msgstr "കോട്ട വീണു!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "ഒന്നാം കളിക്കാരൻ ജയിച്ചു!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "രണ്ടാം കളിക്കാരൻ ജയിച്ചു!"
+
+msgid "Çok çalışmalısın!"
+msgstr "പരിശീലിക്കണം!"
+
+msgid "TEBRİKLER!"
+msgstr "അഭിനന്ദനങ്ങൾ!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "കൂടുതൽ പരിശീലിക്കണം!"
+
+msgid "Alan Savunması"
+msgstr "വിസ്തീർണ പ്രതിരോധം"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "പതിപ്പ് {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "ടച്ച് ബോർഡിനായി രണ്ടുപേരുടെ വിസ്തീർണ, ചുറ്റളവ്, കോട്ട കളി"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "സ്വതന്ത്ര സോഫ്റ്റ്‌വെയർ: GNU GPL 3.0 അല്ലെങ്കിൽ പുതിയത്"
+
+msgid "Sistem dili"
+msgstr "സിസ്റ്റം ഭാഷ"
+
+msgid "KAPAT"
+msgstr "അടയ്ക്കുക"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "ദൗത്യം {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "നിർണായകം +10"
+
+msgid "Alan: {} br²"
+msgstr "വിസ്തീർണം: {} യൂ²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "വിസ്തീർണം: {} യൂ²   ചുറ്റളവ്: {} യൂ"
+
+msgid "   ({} parça!)"
+msgstr "   ({} കഷണം!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "എണ്ണൽ ഓഫ്: വിസ്തീർണം സ്വയം കണക്കാക്കുക"
+
+msgid "KİLİTLİ {} sn"
+msgstr "പൂട്ടി {} സെ."
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "സമയം കഴിഞ്ഞു! മാതൃകാ ഉത്തരം:"
+
+msgid "GÖREV {}"
+msgstr "ദൗത്യം {}"
+
+msgid "Görev kartını oku!"
+msgstr "ദൗത്യ കാർഡ് വായിക്കൂ!"
+
+msgid "TEMİZLE"
+msgstr "ഒഴിക്കുക"
+
+msgid "ARAÇ (değiştir)"
+msgstr "ഉപകരണം (മാറ്റുക)"
+
+msgid "ARAÇ"
+msgstr "ഉപകരണം"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "പണിയുക / വെടിവെക്കുക!"
+
+msgid "KRİTİK −{}"
+msgstr "നിർണായകം −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "ഉറപ്പാണോ?"
+
+msgid "MENÜ"
+msgstr "മെനു"
+
+msgid "{} KAZANDI!"
+msgstr "{} ജയിച്ചു!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "മോഡ്: {} ({})  ·  {} ദൗത്യം"
+
+msgid "Kale canı: {} / 100"
+msgstr "കോട്ടയുടെ ബലം: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "ശരിയായ രൂപങ്ങൾ: {}  (നിർണായകം {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "തെറ്റായ രൂപങ്ങൾ: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "നിങ്ങൾ രൂപമൊന്നും അയച്ചില്ല!"
+
+msgid "Hiç yanlış yok!"
+msgstr "ഒരു തെറ്റുപോലുമില്ല!"
+
+msgid "Tekrar çalış:"
+msgstr "വീണ്ടും പരിശീലിക്കുക:"
+
+msgid "TEKRAR OYNA"
+msgstr "വീണ്ടും കളിക്കുക"
+
+msgid "ANA MENÜ"
+msgstr "പ്രധാന മെനു"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "എണ്ണൽ: ഓൺ"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "എണ്ണൽ: ഓഫ്"
+
+msgid "SES: AÇIK"
+msgstr "ശബ്ദം: ഓൺ"
+
+msgid "SES: KAPALI"
+msgstr "ശബ്ദം: ഓഫ്"
+
+msgid "HAKKINDA"
+msgstr "ആമുഖം"
+
+msgid "ÇIKIŞ"
+msgstr "നിർത്തുക"
+
+msgid "ALAN SAVUNMASI"
+msgstr "വിസ്തീർണ പ്രതിരോധം"
+
+msgid "Kale İnşası"
+msgstr "കോട്ട നിർമാണം"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "ദൗത്യത്തിലെ രൂപം ഗ്രിഡിൽ വരച്ച് പണിയുക / വെടിവെക്കുക വഴി എതിരാളിയുടെ കോട്ട തകർക്കൂ!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "വിസ്തീർണം = a × b      ചുറ്റളവ് = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "ഇടത് കളിക്കാരൻ 1 (നീല), വലത് കളിക്കാരൻ 2 (ഓറഞ്ച്). വിരൽ വലിക്കുക: ചതുരം വരയ്ക്കുക അല്ലെങ്കിൽ കള്ളികൾ നിറയ്ക്കുക."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "ശരിയായ രൂപം 25 നാശം; ഏറ്റവും കുറഞ്ഞ ചുറ്റളവ്/കൂടിയ വിസ്തീർണം അല്ലെങ്കിൽ 3 സെക്കൻഡിൽ താഴെ +10 നിർണായകം. തെറ്റിന് 1.5 സെ. പൂട്ട്."
+
+msgid "Aferin!"
+msgstr "കൊള്ളാം!"
+
+msgid "Bravo!"
+msgstr "ഭേഷ്!"
+
+msgid "Harika!"
+msgstr "ഗംഭീരം!"
+
+msgid "Süpersin!"
+msgstr "നിങ്ങൾ സൂപ്പർ!"
+
+msgid "Çok güzel!"
+msgstr "വളരെ നന്നായി!"
+
+msgid "Tebrikler!"
+msgstr "അഭിനന്ദനങ്ങൾ!"
+
+msgid "AFERİN!"
+msgstr "കൊള്ളാം!"
+
+msgid "BRAVO!"
+msgstr "ഭേഷ്!"
+
+msgid "HARİKA!"
+msgstr "ഗംഭീരം!"
+
+msgid "SÜPERSİN!"
+msgstr "നിങ്ങൾ സൂപ്പർ!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "വളരെ നന്നായി!"
+
+msgid "KOLAY"
+msgstr "എളുപ്പം"
+
+msgid "ORTA"
+msgstr "ഇടത്തരം"
+
+msgid "USTA"
+msgstr "വിദഗ്ധൻ"
+
+msgid "Temel alan"
+msgstr "അടിസ്ഥാന വിസ്തീർണം"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "വിസ്തീർണവും ചുറ്റളവും"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "സംയുക്ത രൂപം, മട്ടത്രികോണം"
+
+msgid "Alanı verilen kare"
+msgstr "തന്ന വിസ്തീർണമുള്ള"
+
+msgid "ve dikdörtgenler"
+msgstr "സമചതുരവും ചതുരവും"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "ഒരേ വിസ്തീർണം, വേറെ ചുറ്റളവ്;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "കുറഞ്ഞ ചുറ്റളവ്, കൂടിയ വിസ്തീർണം"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "L, T പോലെ ഒറ്റക്കഷണ രൂപങ്ങൾ"
+
+msgid "ve köşeden dik üçgen"
+msgstr "മൂലയിൽ നിന്ന് മട്ടത്രികോണം"
+
+msgid "DİKDÖRTGEN"
+msgstr "ചതുരം"
+
+msgid "SERBEST"
+msgstr "സ്വതന്ത്രം"
+
+msgid "DİK ÜÇGEN"
+msgstr "മട്ടത്രികോണം"
+
+msgid "{} br²"
+msgstr "{} യൂ²"
+
+msgid "Alanı {}"
+msgstr "വിസ്തീർണം {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "ഒരു ചതുരം വരയ്ക്കുക"
+
+msgid "olan bir kare çiz"
+msgstr "ഒരു സമചതുരം വരയ്ക്കുക"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "വിസ്തീർണം {}, ചുറ്റളവ് {} യൂ:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "ചതുരം വരയ്ക്കുക"
+
+msgid "Alanı {} olan,"
+msgstr "വിസ്തീർണം {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "ഏറ്റവും കുറഞ്ഞ ചുറ്റളവുള്ള ചതുരം"
+
+msgid "Çevresi {} br olan,"
+msgstr "ചുറ്റളവ് {} യൂ:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "ഏറ്റവും കൂടിയ വിസ്തീർണമുള്ള ചതുരം"
+
+msgid "olan tek parça şekil"
+msgstr "ഒറ്റക്കഷണ രൂപം"
+
+msgid "Alanı {} olan"
+msgstr "വിസ്തീർണം {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "ഒരു മട്ടത്രികോണം വരയ്ക്കുക"
+
+msgid "örnek şekil"
+msgstr "മാതൃകാ രൂപം"
+
+msgid "Alan {}, istenen {}"
+msgstr "വിസ്തീർണം {}, വേണ്ടത് {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "മൂലയിൽ നിന്ന് മൂലയിലേക്ക് മട്ടത്രികോണം വരയ്ക്കണം"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "ഏകക കള്ളികൾ കൊണ്ട് രൂപം വരയ്ക്കണം"
+
+msgid "{},5 br²"
+msgstr "{}.5 യൂ²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "രൂപം മുറിഞ്ഞു: {} കഷണം"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "ഈ രൂപം ചതുരമല്ല"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} സമചതുരമല്ല, വശങ്ങൾ തുല്യമാകണം"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "ചുറ്റളവ് {} യൂ, വേണ്ടത് {} യൂ"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "ചുറ്റളവ് {} യൂ; ഇതിലും കുറഞ്ഞതുണ്ട്"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "വിസ്തീർണം {}; ഇതിലും കൂടിയതുണ്ട്"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "രൂപത്തിനുള്ളിൽ വിടവുണ്ട്"

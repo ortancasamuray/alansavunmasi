@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: hu\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Nincs félkövér betűtípus (a fonts-dejavu-core csomag szükséges)"
+
+msgid "1. OYUNCU"
+msgstr "1. JÁTÉKOS"
+
+msgid "2. OYUNCU"
+msgstr "2. JÁTÉKOS"
+
+msgid "Yeni görev!"
+msgstr "Új feladat!"
+
+msgid "Önce şekil çiz!"
+msgstr "Előbb rajzolj alakzatot!"
+
+msgid "Yanlış şekil!"
+msgstr "Rossz alakzat!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "KRITIKUS TALÁLAT!"
+
+msgid "Kritik vuruş!"
+msgstr "Kritikus találat!"
+
+msgid "Süre bitti!"
+msgstr "Lejárt az idő!"
+
+msgid "Kale yıkıldı!"
+msgstr "Elesett a vár!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Az első játékos nyert!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "A második játékos nyert!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Gyakorolnod kell!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATULÁLUNK!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Többet kell gyakorolnod!"
+
+msgid "Alan Savunması"
+msgstr "Területvédelem"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "{} verzió"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Kétszemélyes terület-, kerület- és várjáték érintőtáblára"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Szabad szoftver: GNU GPL 3.0 vagy újabb"
+
+msgid "Sistem dili"
+msgstr "Rendszernyelv"
+
+msgid "KAPAT"
+msgstr "BEZÁRÁS"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "{}. FELADAT  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "KRITIKUS +10"
+
+msgid "Alan: {} br²"
+msgstr "Terület: {} e²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Terület: {} e²   Kerület: {} e"
+
+msgid "   ({} parça!)"
+msgstr "   ({} darab!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "A számláló ki: számold ki magad a területet"
+
+msgid "KİLİTLİ {} sn"
+msgstr "ZÁROLVA {} mp"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "LEJÁRT AZ IDŐ! Mintamegoldás:"
+
+msgid "GÖREV {}"
+msgstr "{}. FELADAT"
+
+msgid "Görev kartını oku!"
+msgstr "Olvasd el a feladatkártyát!"
+
+msgid "TEMİZLE"
+msgstr "ÜRÍTÉS"
+
+msgid "ARAÇ (değiştir)"
+msgstr "ESZKÖZ (csere)"
+
+msgid "ARAÇ"
+msgstr "ESZKÖZ"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "ÉPÍTÉS / TŰZ!"
+
+msgid "KRİTİK −{}"
+msgstr "KRITIKUS −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "BIZTOS?"
+
+msgid "MENÜ"
+msgstr "MENÜ"
+
+msgid "{} KAZANDI!"
+msgstr "{} NYERT!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Mód: {} ({})  ·  {} feladat"
+
+msgid "Kale canı: {} / 100"
+msgstr "A vár ereje: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Jó alakzatok: {}  (kritikus {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Rossz alakzatok: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Egy alakzatot sem küldtél!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Egy hiba sem volt!"
+
+msgid "Tekrar çalış:"
+msgstr "Gyakorold még:"
+
+msgid "TEKRAR OYNA"
+msgstr "JÁTÉK ÚJRA"
+
+msgid "ANA MENÜ"
+msgstr "FŐMENÜ"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "SZÁMLÁLÓ: BE"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "SZÁMLÁLÓ: KI"
+
+msgid "SES: AÇIK"
+msgstr "HANG: BE"
+
+msgid "SES: KAPALI"
+msgstr "HANG: KI"
+
+msgid "HAKKINDA"
+msgstr "NÉVJEGY"
+
+msgid "ÇIKIŞ"
+msgstr "KILÉPÉS"
+
+msgid "ALAN SAVUNMASI"
+msgstr "TERÜLETVÉDELEM"
+
+msgid "Kale İnşası"
+msgstr "Várépítés"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Rajzold meg a kért alakzatot, és az ÉPÍTÉS / TŰZ gombbal találd el az ellenfél várát!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Terület = a × b      Kerület = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Bal oldal: 1. játékos (kék), jobb oldal: 2. játékos (narancs). Húzd az ujjad: rajzolj téglalapot, vagy színezz kockákat."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Jó alakzat: 25 sebzés; legkisebb kerület/legnagyobb terület vagy 3 mp alatt: +10 KRITIKUS. A rossz alakzat 1,5 mp-re zárol."
+
+msgid "Aferin!"
+msgstr "Szép munka!"
+
+msgid "Bravo!"
+msgstr "Bravó!"
+
+msgid "Harika!"
+msgstr "Nagyszerű!"
+
+msgid "Süpersin!"
+msgstr "Szuper vagy!"
+
+msgid "Çok güzel!"
+msgstr "Nagyon szép!"
+
+msgid "Tebrikler!"
+msgstr "Gratulálunk!"
+
+msgid "AFERİN!"
+msgstr "SZÉP MUNKA!"
+
+msgid "BRAVO!"
+msgstr "BRAVÓ!"
+
+msgid "HARİKA!"
+msgstr "NAGYSZERŰ!"
+
+msgid "SÜPERSİN!"
+msgstr "SZUPER VAGY!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "NAGYON SZÉP!"
+
+msgid "KOLAY"
+msgstr "KÖNNYŰ"
+
+msgid "ORTA"
+msgstr "KÖZEPES"
+
+msgid "USTA"
+msgstr "MESTER"
+
+msgid "Temel alan"
+msgstr "Alapterület"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Terület és kerület"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Összetett alakzat, háromszög"
+
+msgid "Alanı verilen kare"
+msgstr "Adott területű négyzetek"
+
+msgid "ve dikdörtgenler"
+msgstr "és téglalapok"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Azonos terület, más kerület;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "legkisebb kerület, legnagyobb terület"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Egybefüggő alakzatok (L, T)"
+
+msgid "ve köşeden dik üçgen"
+msgstr "és derékszögű háromszög"
+
+msgid "DİKDÖRTGEN"
+msgstr "TÉGLALAP"
+
+msgid "SERBEST"
+msgstr "SZABAD"
+
+msgid "DİK ÜÇGEN"
+msgstr "DERÉKSZÖGŰ HÁROMSZÖG"
+
+msgid "{} br²"
+msgstr "{} e²"
+
+msgid "Alanı {}"
+msgstr "Terület: {}"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "rajzolj egy téglalapot"
+
+msgid "olan bir kare çiz"
+msgstr "rajzolj egy négyzetet"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Terület: {}, kerület: {} e"
+
+msgid "olan dikdörtgen çiz"
+msgstr "rajzold meg a téglalapot"
+
+msgid "Alanı {} olan,"
+msgstr "Terület: {}"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "LEGKISEBB kerületű téglalap"
+
+msgid "Çevresi {} br olan,"
+msgstr "Kerület: {} e"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "LEGNAGYOBB területű téglalap"
+
+msgid "olan tek parça şekil"
+msgstr "egybefüggő alakzat"
+
+msgid "Alanı {} olan"
+msgstr "Terület: {}"
+
+msgid "bir dik üçgen çiz"
+msgstr "rajzolj derékszögű háromszöget"
+
+msgid "örnek şekil"
+msgstr "mintaalakzat"
+
+msgid "Alan {}, istenen {}"
+msgstr "Terület {}, a kért {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Rajzolj derékszögű háromszöget saroktól sarokig"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Egységkockákkal rajzold meg az alakzatot"
+
+msgid "{},5 br²"
+msgstr "{},5 e²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Szétesett alakzat: {} darab"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Ez az alakzat nem téglalap"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} nem négyzet, az oldalak legyenek egyenlők"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Kerület {} e, a kért {} e"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Kerület {} e; van rövidebb"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Terület {}; van nagyobb"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "Lyuk van az alakzatban"

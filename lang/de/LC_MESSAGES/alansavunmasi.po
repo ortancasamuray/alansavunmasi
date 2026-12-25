@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Fette Schrift nicht gefunden (Paket fonts-dejavu-core muss installiert sein)"
+
+msgid "1. OYUNCU"
+msgstr "SPIELER 1"
+
+msgid "2. OYUNCU"
+msgstr "SPIELER 2"
+
+msgid "Yeni görev!"
+msgstr "Neue Aufgabe!"
+
+msgid "Önce şekil çiz!"
+msgstr "Zeichne zuerst eine Form!"
+
+msgid "Yanlış şekil!"
+msgstr "Falsche Form!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "KRITISCHER TREFFER!"
+
+msgid "Kritik vuruş!"
+msgstr "Kritischer Treffer!"
+
+msgid "Süre bitti!"
+msgstr "Zeit abgelaufen!"
+
+msgid "Kale yıkıldı!"
+msgstr "Die Burg ist gefallen!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Spieler eins gewinnt!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Spieler zwei gewinnt!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Du musst mehr üben!"
+
+msgid "TEBRİKLER!"
+msgstr "GLÜCKWUNSCH!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Du musst noch mehr üben!"
+
+msgid "Alan Savunması"
+msgstr "Flächenverteidigung"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Version {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Flächen-, Umfangs- und Burgenspiel für zwei an der Touch-Tafel"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Freie Software: GNU GPL 3.0 oder später"
+
+msgid "Sistem dili"
+msgstr "Systemsprache"
+
+msgid "KAPAT"
+msgstr "SCHLIESSEN"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "AUFGABE {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "KRITISCH +10"
+
+msgid "Alan: {} br²"
+msgstr "Fläche: {} FE"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Fläche: {} FE   Umfang: {} LE"
+
+msgid "   ({} parça!)"
+msgstr "   ({} Teile!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Live-Zähler aus: Berechne die Fläche selbst"
+
+msgid "KİLİTLİ {} sn"
+msgstr "GESPERRT {} s"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "ZEIT UM! Beispiellösung:"
+
+msgid "GÖREV {}"
+msgstr "AUFGABE {}"
+
+msgid "Görev kartını oku!"
+msgstr "Lies die Aufgabenkarte!"
+
+msgid "TEMİZLE"
+msgstr "LEEREN"
+
+msgid "ARAÇ (değiştir)"
+msgstr "WERKZEUG (ändern)"
+
+msgid "ARAÇ"
+msgstr "WERKZEUG"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "BAUEN / FEUER!"
+
+msgid "KRİTİK −{}"
+msgstr "KRITISCH −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "SICHER?"
+
+msgid "MENÜ"
+msgstr "MENÜ"
+
+msgid "{} KAZANDI!"
+msgstr "{} GEWINNT!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Modus: {} ({})  ·  {} Aufgaben"
+
+msgid "Kale canı: {} / 100"
+msgstr "Burg: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Richtige Formen: {}  (kritisch {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Falsche Formen: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Du hast keine Form abgeschickt!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Kein einziger Fehler!"
+
+msgid "Tekrar çalış:"
+msgstr "Noch einmal üben:"
+
+msgid "TEKRAR OYNA"
+msgstr "NOCHMAL SPIELEN"
+
+msgid "ANA MENÜ"
+msgstr "HAUPTMENÜ"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "LIVE-ZÄHLER: AN"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "LIVE-ZÄHLER: AUS"
+
+msgid "SES: AÇIK"
+msgstr "TON: AN"
+
+msgid "SES: KAPALI"
+msgstr "TON: AUS"
+
+msgid "HAKKINDA"
+msgstr "ÜBER"
+
+msgid "ÇIKIŞ"
+msgstr "BEENDEN"
+
+msgid "ALAN SAVUNMASI"
+msgstr "FLÄCHENVERTEIDIGUNG"
+
+msgid "Kale İnşası"
+msgstr "Burgbau"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Zeichne die gesuchte Form ins Gitter und triff mit BAUEN / FEUER die Burg des Gegners!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Fläche = a × b      Umfang = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Linke Hälfte Spieler 1 (blau), rechte Hälfte Spieler 2 (orange). Ziehe mit dem Finger: Rechteck aufziehen oder Kästchen ausmalen."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Richtige Form 25 Schaden; kürzester Umfang/größte Fläche oder unter 3 s +10 KRITISCH. Falsche Form sperrt 1,5 s."
+
+msgid "Aferin!"
+msgstr "Gut gemacht!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Wunderbar!"
+
+msgid "Süpersin!"
+msgstr "Du bist super!"
+
+msgid "Çok güzel!"
+msgstr "Sehr schön!"
+
+msgid "Tebrikler!"
+msgstr "Glückwunsch!"
+
+msgid "AFERİN!"
+msgstr "GUT GEMACHT!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "WUNDERBAR!"
+
+msgid "SÜPERSİN!"
+msgstr "DU BIST SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "SEHR SCHÖN!"
+
+msgid "KOLAY"
+msgstr "LEICHT"
+
+msgid "ORTA"
+msgstr "MITTEL"
+
+msgid "USTA"
+msgstr "MEISTER"
+
+msgid "Temel alan"
+msgstr "Grundflächen"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Fläche und Umfang"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Zusammengesetzt, rechtw. Dreieck"
+
+msgid "Alanı verilen kare"
+msgstr "Quadrate und Rechtecke"
+
+msgid "ve dikdörtgenler"
+msgstr "mit gegebener Fläche"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Gleiche Fläche, anderer Umfang;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "kürzester Umfang, größte Fläche"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Zusammenhängende Formen wie L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "und rechtwinkliges Dreieck"
+
+msgid "DİKDÖRTGEN"
+msgstr "RECHTECK"
+
+msgid "SERBEST"
+msgstr "FREI"
+
+msgid "DİK ÜÇGEN"
+msgstr "RECHTW. DREIECK"
+
+msgid "{} br²"
+msgstr "{} FE"
+
+msgid "Alanı {}"
+msgstr "Fläche {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "zeichne ein Rechteck"
+
+msgid "olan bir kare çiz"
+msgstr "zeichne ein Quadrat"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Fläche {}, Umfang {} LE:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "zeichne das Rechteck"
+
+msgid "Alanı {} olan,"
+msgstr "Fläche {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "Rechteck mit KÜRZESTEM Umfang"
+
+msgid "Çevresi {} br olan,"
+msgstr "Umfang {} LE:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "Rechteck mit GRÖSSTER Fläche"
+
+msgid "olan tek parça şekil"
+msgstr "zusammenhängende Form"
+
+msgid "Alanı {} olan"
+msgstr "Fläche {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "zeichne ein rechtwinkliges Dreieck"
+
+msgid "örnek şekil"
+msgstr "Beispielform"
+
+msgid "Alan {}, istenen {}"
+msgstr "Fläche {}, gesucht {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Zeichne ein rechtwinkliges Dreieck von Ecke zu Ecke"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Zeichne die Form mit Einheitsquadraten"
+
+msgid "{},5 br²"
+msgstr "{},5 FE"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Form zerfällt: {} Teile"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Diese Form ist kein Rechteck"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} ist kein Quadrat, die Seiten müssen gleich sein"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Umfang {} LE, gesucht {} LE"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Umfang {} LE; es geht kürzer"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Fläche {}; es geht größer"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "In der Form ist eine Lücke"

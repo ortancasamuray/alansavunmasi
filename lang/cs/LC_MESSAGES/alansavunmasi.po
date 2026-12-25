@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: cs\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "Tučné písmo nenalezeno (je třeba balíček fonts-dejavu-core)"
+
+msgid "1. OYUNCU"
+msgstr "HRÁČ 1"
+
+msgid "2. OYUNCU"
+msgstr "HRÁČ 2"
+
+msgid "Yeni görev!"
+msgstr "Nový úkol!"
+
+msgid "Önce şekil çiz!"
+msgstr "Nejdřív nakresli tvar!"
+
+msgid "Yanlış şekil!"
+msgstr "Špatný tvar!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "KRITICKÝ ZÁSAH!"
+
+msgid "Kritik vuruş!"
+msgstr "Kritický zásah!"
+
+msgid "Süre bitti!"
+msgstr "Konec času!"
+
+msgid "Kale yıkıldı!"
+msgstr "Hrad padl!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "Vyhrál první hráč!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "Vyhrál druhý hráč!"
+
+msgid "Çok çalışmalısın!"
+msgstr "Musíš víc cvičit!"
+
+msgid "TEBRİKLER!"
+msgstr "GRATULUJEME!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "Musíš cvičit ještě víc!"
+
+msgid "Alan Savunması"
+msgstr "Obrana obsahu"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "Verze {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "Hra o obsahu, obvodu a hradech pro dva na dotykovou tabuli"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "Svobodný software: GNU GPL 3.0 nebo novější"
+
+msgid "Sistem dili"
+msgstr "Jazyk systému"
+
+msgid "KAPAT"
+msgstr "ZAVŘÍT"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "ÚKOL {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "KRITICKÝ +10"
+
+msgid "Alan: {} br²"
+msgstr "Obsah: {} j²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "Obsah: {} j²   Obvod: {} j"
+
+msgid "   ({} parça!)"
+msgstr "   (částí: {}!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "Počítadlo vypnuto: spočítej obsah sám"
+
+msgid "KİLİTLİ {} sn"
+msgstr "ZAMČENO {} s"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "KONEC ČASU! Ukázkové řešení:"
+
+msgid "GÖREV {}"
+msgstr "ÚKOL {}"
+
+msgid "Görev kartını oku!"
+msgstr "Přečti si kartu úkolu!"
+
+msgid "TEMİZLE"
+msgstr "VYPRÁZDNIT"
+
+msgid "ARAÇ (değiştir)"
+msgstr "NÁSTROJ (změnit)"
+
+msgid "ARAÇ"
+msgstr "NÁSTROJ"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "STAVĚT / PAL!"
+
+msgid "KRİTİK −{}"
+msgstr "KRITICKÝ −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "OPRAVDU?"
+
+msgid "MENÜ"
+msgstr "MENU"
+
+msgid "{} KAZANDI!"
+msgstr "{} VYHRÁVÁ!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "Režim: {} ({})  ·  úkolů: {}"
+
+msgid "Kale canı: {} / 100"
+msgstr "Život hradu: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "Správné tvary: {}  (kritické {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "Špatné tvary: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "Žádný tvar nebyl odeslán!"
+
+msgid "Hiç yanlış yok!"
+msgstr "Žádná chyba!"
+
+msgid "Tekrar çalış:"
+msgstr "Zopakuj si:"
+
+msgid "TEKRAR OYNA"
+msgstr "HRÁT ZNOVU"
+
+msgid "ANA MENÜ"
+msgstr "HLAVNÍ MENU"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "POČÍTADLO: ZAP."
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "POČÍTADLO: VYP."
+
+msgid "SES: AÇIK"
+msgstr "ZVUK: ZAP."
+
+msgid "SES: KAPALI"
+msgstr "ZVUK: VYP."
+
+msgid "HAKKINDA"
+msgstr "O APLIKACI"
+
+msgid "ÇIKIŞ"
+msgstr "KONEC"
+
+msgid "ALAN SAVUNMASI"
+msgstr "OBRANA OBSAHU"
+
+msgid "Kale İnşası"
+msgstr "Stavba hradu"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "Nakresli zadaný tvar a tlačítkem STAVĚT / PAL zasáhni soupeřův hrad!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "Obsah = a × b      Obvod = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "Vlevo hráč 1 (modrý), vpravo hráč 2 (oranžový). Táhni prstem: roztáhni obdélník, nebo vybarvi čtverečky."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "Správný tvar 25 poškození; nejkratší obvod/největší obsah nebo do 3 s +10 KRITICKÝ. Špatný tvar zamkne na 1,5 s."
+
+msgid "Aferin!"
+msgstr "Dobrá práce!"
+
+msgid "Bravo!"
+msgstr "Bravo!"
+
+msgid "Harika!"
+msgstr "Skvělé!"
+
+msgid "Süpersin!"
+msgstr "Jsi super!"
+
+msgid "Çok güzel!"
+msgstr "Moc hezké!"
+
+msgid "Tebrikler!"
+msgstr "Gratulujeme!"
+
+msgid "AFERİN!"
+msgstr "DOBRÁ PRÁCE!"
+
+msgid "BRAVO!"
+msgstr "BRAVO!"
+
+msgid "HARİKA!"
+msgstr "SKVĚLÉ!"
+
+msgid "SÜPERSİN!"
+msgstr "JSI SUPER!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "MOC HEZKÉ!"
+
+msgid "KOLAY"
+msgstr "LEHKÁ"
+
+msgid "ORTA"
+msgstr "STŘEDNÍ"
+
+msgid "USTA"
+msgstr "MISTR"
+
+msgid "Temel alan"
+msgstr "Základní obsah"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "Obsah a obvod"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "Složený tvar, trojúhelník"
+
+msgid "Alanı verilen kare"
+msgstr "Čtverce a obdélníky"
+
+msgid "ve dikdörtgenler"
+msgstr "s daným obsahem"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "Stejný obsah, jiný obvod;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "nejkratší obvod, největší obsah"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "Souvislé tvary jako L, T"
+
+msgid "ve köşeden dik üçgen"
+msgstr "a pravoúhlý trojúhelník"
+
+msgid "DİKDÖRTGEN"
+msgstr "OBDÉLNÍK"
+
+msgid "SERBEST"
+msgstr "VOLNÝ"
+
+msgid "DİK ÜÇGEN"
+msgstr "PRAVOÚHLÝ TROJÚHELNÍK"
+
+msgid "{} br²"
+msgstr "{} j²"
+
+msgid "Alanı {}"
+msgstr "Obsah {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "nakresli obdélník"
+
+msgid "olan bir kare çiz"
+msgstr "nakresli čtverec"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "Obsah {}, obvod {} j:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "nakresli obdélník"
+
+msgid "Alanı {} olan,"
+msgstr "Obsah {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "obdélník s NEJKRATŠÍM obvodem"
+
+msgid "Çevresi {} br olan,"
+msgstr "Obvod {} j:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "obdélník s NEJVĚTŠÍM obsahem"
+
+msgid "olan tek parça şekil"
+msgstr "souvislý tvar"
+
+msgid "Alanı {} olan"
+msgstr "Obsah {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "nakresli pravoúhlý trojúhelník"
+
+msgid "örnek şekil"
+msgstr "ukázkový tvar"
+
+msgid "Alan {}, istenen {}"
+msgstr "Obsah {}, požadován {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "Nakresli pravoúhlý trojúhelník od rohu k rohu"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "Nakresli tvar z jednotkových čtverečků"
+
+msgid "{},5 br²"
+msgstr "{},5 j²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "Tvar je roztržený, částí: {}"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "Tento tvar není obdélník"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {} není čtverec, strany musí být stejné"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "Obvod {} j, požadován {} j"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "Obvod {} j; jde to kratší"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "Obsah {}; jde to větší"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "Uvnitř tvaru je díra"

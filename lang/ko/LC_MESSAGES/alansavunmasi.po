@@ -1,0 +1,339 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+"Language: ko\n"
+
+msgid "Kalın yazı tipi bulunamadı (fonts-dejavu-core paketi kurulu olmalı)"
+msgstr "굵은 글꼴을 찾을 수 없음 (fonts-dejavu-core 패키지 필요)"
+
+msgid "1. OYUNCU"
+msgstr "플레이어 1"
+
+msgid "2. OYUNCU"
+msgstr "플레이어 2"
+
+msgid "Yeni görev!"
+msgstr "새 임무!"
+
+msgid "Önce şekil çiz!"
+msgstr "먼저 도형을 그리세요!"
+
+msgid "Yanlış şekil!"
+msgstr "틀린 도형!"
+
+msgid "KRİTİK VURUŞ!"
+msgstr "치명타!"
+
+msgid "Kritik vuruş!"
+msgstr "치명타!"
+
+msgid "Süre bitti!"
+msgstr "시간이 끝났습니다!"
+
+msgid "Kale yıkıldı!"
+msgstr "성이 무너졌습니다!"
+
+msgid "Birinci oyuncu kazandı!"
+msgstr "첫 번째 플레이어 승리!"
+
+msgid "İkinci oyuncu kazandı!"
+msgstr "두 번째 플레이어 승리!"
+
+msgid "Çok çalışmalısın!"
+msgstr "연습이 필요해요!"
+
+msgid "TEBRİKLER!"
+msgstr "축하합니다!"
+
+msgid "Daha çok çalışmalısın!"
+msgstr "더 많이 연습해야 해요!"
+
+msgid "Alan Savunması"
+msgstr "넓이 방어전"
+
+msgid "revision = \""
+msgstr "revision = \""
+
+msgid "Sürüm {}"
+msgstr "버전 {}"
+
+msgid "İki kişilik, dokunmatik tahta için alan, çevre ve kale savaşı oyunu"
+msgstr "터치 칠판용 2인 넓이·둘레·성 싸움 게임"
+
+msgid "Özgür yazılımdır: GNU GPL 3.0 ya da sonraki sürümleri"
+msgstr "자유 소프트웨어: GNU GPL 3.0 이상"
+
+msgid "Sistem dili"
+msgstr "시스템 언어"
+
+msgid "KAPAT"
+msgstr "닫기"
+
+msgid "GÖREV {}  ·  {}"
+msgstr "임무 {}  ·  {}"
+
+msgid "KRİTİK +10"
+msgstr "치명타 +10"
+
+msgid "Alan: {} br²"
+msgstr "넓이: {} 단위²"
+
+msgid "Alan: {} br²   Çevre: {} br"
+msgstr "넓이: {} 단위²   둘레: {} 단위"
+
+msgid "   ({} parça!)"
+msgstr "   ({}조각!)"
+
+msgid "Canlı sayaç kapalı: alanı kendin hesapla"
+msgstr "실시간 계산 꺼짐: 넓이를 직접 구하세요"
+
+msgid "KİLİTLİ {} sn"
+msgstr "잠김 {}초"
+
+msgid "SÜRE DOLDU! Örnek çözüm:"
+msgstr "시간 끝! 예시 답:"
+
+msgid "GÖREV {}"
+msgstr "임무 {}"
+
+msgid "Görev kartını oku!"
+msgstr "임무 카드를 읽으세요!"
+
+msgid "TEMİZLE"
+msgstr "비우기"
+
+msgid "ARAÇ (değiştir)"
+msgstr "도구 (바꾸기)"
+
+msgid "ARAÇ"
+msgstr "도구"
+
+msgid "İNŞA ET / ATEŞLE!"
+msgstr "건설 / 발사!"
+
+msgid "KRİTİK −{}"
+msgstr "치명타 −{}"
+
+msgid "EMİN MİSİN?"
+msgstr "정말요?"
+
+msgid "MENÜ"
+msgstr "메뉴"
+
+msgid "{} KAZANDI!"
+msgstr "{} 승리!"
+
+msgid "Mod: {} ({})  ·  {} görev"
+msgstr "모드: {} ({})  ·  임무 {}개"
+
+msgid "Kale canı: {} / 100"
+msgstr "성 체력: {} / 100"
+
+msgid "Doğru şekil: {}  (kritik {})"
+msgstr "맞은 도형: {}  (치명타 {})"
+
+msgid "Yanlış şekil: {}"
+msgstr "틀린 도형: {}"
+
+msgid "Hiç şekil göndermedin!"
+msgstr "도형을 한 번도 보내지 않았어요!"
+
+msgid "Hiç yanlış yok!"
+msgstr "틀린 문제가 없어요!"
+
+msgid "Tekrar çalış:"
+msgstr "다시 연습:"
+
+msgid "TEKRAR OYNA"
+msgstr "다시 하기"
+
+msgid "ANA MENÜ"
+msgstr "메인 메뉴"
+
+msgid "CANLI SAYAÇ: AÇIK"
+msgstr "실시간 계산: 켬"
+
+msgid "CANLI SAYAÇ: KAPALI"
+msgstr "실시간 계산: 끔"
+
+msgid "SES: AÇIK"
+msgstr "소리: 켬"
+
+msgid "SES: KAPALI"
+msgstr "소리: 끔"
+
+msgid "HAKKINDA"
+msgstr "정보"
+
+msgid "ÇIKIŞ"
+msgstr "나가기"
+
+msgid "ALAN SAVUNMASI"
+msgstr "넓이 방어전"
+
+msgid "Kale İnşası"
+msgstr "성 짓기"
+
+msgid "Görevdeki şekli ızgarada çiz, İNŞA ET / ATEŞLE ile rakip kaleyi vur!"
+msgstr "임무의 도형을 격자에 그리고 건설 / 발사로 상대 성을 맞히세요!"
+
+msgid "Alan = a × b      Çevre = 2 × (a + b)"
+msgstr "넓이 = a × b      둘레 = 2 × (a + b)"
+
+msgid "Sol yarı 1. oyuncu (mavi), sağ yarı 2. oyuncu (turuncu). Parmağını sürükle: dikdörtgen tara ya da kare boya."
+msgstr "왼쪽 플레이어 1(파랑), 오른쪽 플레이어 2(주황). 손가락을 끌어 직사각형을 그리거나 칸을 칠하세요."
+
+msgid "Doğru şekil 25 hasar; en kısa çevre/en büyük alan ya da 3 sn altı +10 KRİTİK. Yanlış şekil 1,5 sn kilitler."
+msgstr "맞은 도형 피해 25; 가장 짧은 둘레/가장 큰 넓이 또는 3초 이내면 +10 치명타. 틀리면 1.5초 잠깁니다."
+
+msgid "Aferin!"
+msgstr "잘했어요!"
+
+msgid "Bravo!"
+msgstr "브라보!"
+
+msgid "Harika!"
+msgstr "훌륭해요!"
+
+msgid "Süpersin!"
+msgstr "최고예요!"
+
+msgid "Çok güzel!"
+msgstr "아주 좋아요!"
+
+msgid "Tebrikler!"
+msgstr "축하합니다!"
+
+msgid "AFERİN!"
+msgstr "잘했어요!"
+
+msgid "BRAVO!"
+msgstr "브라보!"
+
+msgid "HARİKA!"
+msgstr "훌륭해요!"
+
+msgid "SÜPERSİN!"
+msgstr "최고예요!"
+
+msgid "ÇOK GÜZEL!"
+msgstr "아주 좋아요!"
+
+msgid "KOLAY"
+msgstr "쉬움"
+
+msgid "ORTA"
+msgstr "보통"
+
+msgid "USTA"
+msgstr "고수"
+
+msgid "Temel alan"
+msgstr "기본 넓이"
+
+msgid "Alan ve çevre ilişkisi"
+msgstr "넓이와 둘레의 관계"
+
+msgid "Birleşik şekil, dik üçgen"
+msgstr "복합 도형, 직각삼각형"
+
+msgid "Alanı verilen kare"
+msgstr "넓이가 주어진 정사각형과"
+
+msgid "ve dikdörtgenler"
+msgstr "직사각형"
+
+msgid "Aynı alan, farklı çevre;"
+msgstr "같은 넓이, 다른 둘레;"
+
+msgid "en kısa çevre, en büyük alan"
+msgstr "가장 짧은 둘레, 가장 큰 넓이"
+
+msgid "L, T gibi tek parça şekiller"
+msgstr "L, T 같은 이어진 도형과"
+
+msgid "ve köşeden dik üçgen"
+msgstr "모서리의 직각삼각형"
+
+msgid "DİKDÖRTGEN"
+msgstr "직사각형"
+
+msgid "SERBEST"
+msgstr "자유"
+
+msgid "DİK ÜÇGEN"
+msgstr "직각삼각형"
+
+msgid "{} br²"
+msgstr "{} 단위²"
+
+msgid "Alanı {}"
+msgstr "넓이 {}:"
+
+msgid "olan bir dikdörtgen çiz"
+msgstr "직사각형을 그리세요"
+
+msgid "olan bir kare çiz"
+msgstr "정사각형을 그리세요"
+
+msgid "Alanı {}, çevresi {} br"
+msgstr "넓이 {}, 둘레 {} 단위:"
+
+msgid "olan dikdörtgen çiz"
+msgstr "직사각형을 그리세요"
+
+msgid "Alanı {} olan,"
+msgstr "넓이 {}:"
+
+msgid "çevresi EN KISA dikdörtgen"
+msgstr "둘레가 가장 짧은 직사각형"
+
+msgid "Çevresi {} br olan,"
+msgstr "둘레 {} 단위:"
+
+msgid "alanı EN BÜYÜK dikdörtgen"
+msgstr "넓이가 가장 큰 직사각형"
+
+msgid "olan tek parça şekil"
+msgstr "이어진 도형"
+
+msgid "Alanı {} olan"
+msgstr "넓이 {}:"
+
+msgid "bir dik üçgen çiz"
+msgstr "직각삼각형을 그리세요"
+
+msgid "örnek şekil"
+msgstr "예시 도형"
+
+msgid "Alan {}, istenen {}"
+msgstr "넓이 {}, 필요한 넓이 {}"
+
+msgid "Köşeden köşeye dik üçgen çizmelisin"
+msgstr "모서리에서 모서리로 직각삼각형을 그리세요"
+
+msgid "Birim karelerle şekil çizmelisin"
+msgstr "단위 칸으로 도형을 그리세요"
+
+msgid "{},5 br²"
+msgstr "{}.5 단위²"
+
+msgid "Şekil kopuk: {} parça"
+msgstr "도형이 끊어짐: {}조각"
+
+msgid "Bu şekil dikdörtgen değil"
+msgstr "이 도형은 직사각형이 아닙니다"
+
+msgid "{} × {} kare değil, kenarlar eşit olmalı"
+msgstr "{} × {}은(는) 정사각형이 아닙니다. 변의 길이가 같아야 해요"
+
+msgid "Çevre {} br, istenen {} br"
+msgstr "둘레 {} 단위, 필요한 둘레 {} 단위"
+
+msgid "Çevre {} br; daha kısası var"
+msgstr "둘레 {} 단위; 더 짧은 것이 있어요"
+
+msgid "Alan {}; daha büyüğü var"
+msgstr "넓이 {}; 더 큰 것이 있어요"
+
+msgid "Şeklin içinde boşluk var"
+msgstr "도형 안에 빈칸이 있어요"
